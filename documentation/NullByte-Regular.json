@@ -1,0 +1,5123 @@
+{
+  "family": "Null Byte",
+  "style": "Regular",
+  "version": "1.121",
+  "repository": "https://github.com/LJrobinson/Null-Byte",
+  "source": {
+    "url": "https://github.com/googlefonts/glyphsets/blob/main/data/results/nam/GF_Latin_Core.nam",
+    "git_blob": "1d861a25c49089d1b8818c7a284afff576424ef3",
+    "sha256": "26936a4812ff33ee62a2e8156b9976173755909be84138ca4794a33f123b7d18"
+  },
+  "grid": {
+    "indices": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "units_per_em": 2048,
+    "advance": 2176,
+    "diameter": 384,
+    "pitch": 512,
+    "column_centers": [
+      576,
+      1088,
+      1600
+    ],
+    "row_centers": [
+      1216,
+      704,
+      192
+    ],
+    "mark_origin": "x=0 at the center of the base cell after attachment"
+  },
+  "glyphs": {
+    " ": "",
+    "!": "045",
+    "\"": "1245",
+    "#": "345",
+    "$": "013",
+    "%": "348",
+    "&": "467",
+    "'": "2",
+    "(": "457",
+    ")": "347",
+    "*": "478",
+    "+": "1357",
+    ",": "6",
+    "-": "4",
+    ".": "8",
+    "/": "126",
+    "0": "37",
+    "1": "05",
+    "2": "26",
+    "3": "35",
+    "4": "03",
+    "5": "38",
+    "6": "45",
+    "7": "47",
+    "8": "48",
+    "9": "57",
+    ":": "3457",
+    ";": "7",
+    "<": "2468",
+    "=": "1",
+    ">": "0468",
+    "?": "1246",
+    "@": "246",
+    "A": "468",
+    "B": "134",
+    "C": "147",
+    "D": "048",
+    "E": "248",
+    "F": "578",
+    "G": "124",
+    "H": "125",
+    "I": "146",
+    "J": "346",
+    "K": "014",
+    "L": "234",
+    "M": "024",
+    "N": "047",
+    "O": "678",
+    "P": "247",
+    "Q": "148",
+    "R": "036",
+    "S": "367",
+    "T": "046",
+    "U": "456",
+    "V": "034",
+    "W": "245",
+    "X": "145",
+    "Y": "258",
+    "Z": "012",
+    "[": "3",
+    "\\": "018",
+    "]": "5",
+    "^": "458",
+    "_": "4678",
+    "`": "0",
+    "a": "68",
+    "b": "13",
+    "c": "17",
+    "d": "08",
+    "e": "28",
+    "f": "58",
+    "g": "14",
+    "h": "12",
+    "i": "16",
+    "j": "46",
+    "k": "04",
+    "l": "23",
+    "m": "02",
+    "n": "07",
+    "o": "78",
+    "p": "27",
+    "q": "18",
+    "r": "36",
+    "s": "67",
+    "t": "06",
+    "u": "56",
+    "v": "34",
+    "w": "24",
+    "x": "15",
+    "y": "25",
+    "z": "01",
+    "{": "0346",
+    "|": "0148",
+    "}": "2458",
+    "~": "0134",
+    " ": "",
+    "¡": "0457",
+    "¢": "01347",
+    "£": "03478",
+    "¥": "02457",
+    "§": "01478",
+    "¨": "025",
+    "©": "023568",
+    "ª": "0168",
+    "«": "01357",
+    "®": "01245",
+    "¯": "0127",
+    "°": "01235",
+    "´": "0258",
+    "¶": "012457",
+    "·": "1345",
+    "¸": "3567",
+    "º": "0178",
+    "»": "12357",
+    "¿": "234678",
+    "À": "03468",
+    "Á": "24568",
+    "Â": "13468",
+    "Ã": "04568",
+    "Ä": "024568",
+    "Å": "14568",
+    "Æ": "4568",
+    "Ç": "1347",
+    "È": "23468",
+    "É": "24578",
+    "Ê": "12348",
+    "Ë": "0248",
+    "Ì": "013468",
+    "Í": "124567",
+    "Î": "1346",
+    "Ï": "12467",
+    "Ð": "0458",
+    "Ñ": "0247",
+    "Ò": "03678",
+    "Ó": "24678",
+    "Ô": "3678",
+    "Õ": "23678",
+    "Ö": "02678",
+    "×": "02468",
+    "Ø": "34678",
+    "Ù": "03456",
+    "Ú": "2456",
+    "Û": "3456",
+    "Ü": "02456",
+    "Ý": "12578",
+    "Þ": "2457",
+    "ß": "1467",
+    "à": "0368",
+    "á": "2568",
+    "â": "1368",
+    "ã": "0568",
+    "ä": "02568",
+    "å": "1568",
+    "æ": "568",
+    "ç": "137",
+    "è": "2368",
+    "é": "2578",
+    "ê": "1238",
+    "ë": "028",
+    "ì": "01368",
+    "í": "12567",
+    "î": "136",
+    "ï": "1267",
+    "ð": "058",
+    "ñ": "027",
+    "ò": "0378",
+    "ó": "2478",
+    "ô": "378",
+    "õ": "2378",
+    "ö": "0278",
+    "÷": "13578",
+    "ø": "3478",
+    "ù": "0356",
+    "ú": "256",
+    "û": "356",
+    "ü": "0256",
+    "ý": "1257",
+    "þ": "257",
+    "ÿ": "0257",
+    "Ā": "12468",
+    "ā": "1268",
+    "Ă": "34568",
+    "ă": "3568",
+    "Ą": "3468",
+    "ą": "368",
+    "Ć": "1457",
+    "ć": "157",
+    "Ċ": "1478",
+    "ċ": "178",
+    "Č": "14578",
+    "č": "1578",
+    "Ď": "04578",
+    "ď": "0578",
+    "Đ": "01458",
+    "đ": "0158",
+    "Ē": "01248",
+    "ē": "0128",
+    "Ĕ": "012478",
+    "ĕ": "01278",
+    "Ė": "1248",
+    "ė": "128",
+    "Ę": "12478",
+    "ę": "1278",
+    "Ě": "23458",
+    "ě": "2358",
+    "Ğ": "123458",
+    "ğ": "13458",
+    "Ġ": "01247",
+    "ġ": "0147",
+    "Ģ": "123478",
+    "ģ": "13478",
+    "Ħ": "12457",
+    "ħ": "1247",
+    "Ĩ": "012467",
+    "ĩ": "01267",
+    "Ī": "01467",
+    "ī": "0167",
+    "Ĭ": "134568",
+    "ĭ": "13568",
+    "Į": "1468",
+    "į": "168",
+    "İ": "0146",
+    "ı": "016",
+    "Ĳ": "124568",
+    "ĳ": "12568",
+    "Ķ": "01348",
+    "ķ": "0348",
+    "Ĺ": "2345",
+    "ĺ": "235",
+    "Ļ": "12347",
+    "ļ": "1237",
+    "Ľ": "2347",
+    "ľ": "237",
+    "Ŀ": "234578",
+    "ŀ": "23578",
+    "Ł": "2348",
+    "ł": "238",
+    "Ń": "024567",
+    "ń": "02567",
+    "Ņ": "0347",
+    "ņ": "037",
+    "Ň": "01457",
+    "ň": "0157",
+    "Ŋ": "013478",
+    "ŋ": "01378",
+    "Ō": "13678",
+    "ō": "1378",
+    "Ŏ": "45678",
+    "ŏ": "4578",
+    "Ő": "2678",
+    "ő": "278",
+    "Œ": "04678",
+    "œ": "0478",
+    "Ŕ": "02356",
+    "ŕ": "2356",
+    "Ŗ": "023467",
+    "ŗ": "23467",
+    "Ř": "0236",
+    "ř": "236",
+    "Ś": "23567",
+    "ś": "2567",
+    "Ŝ": "013678",
+    "ŝ": "01678",
+    "Ş": "2367",
+    "ş": "267",
+    "Š": "03567",
+    "š": "0567",
+    "Ţ": "013467",
+    "ţ": "01367",
+    "Ť": "0246",
+    "ť": "026",
+    "Ŧ": "023468",
+    "ŧ": "02368",
+    "Ũ": "234568",
+    "ũ": "23568",
+    "Ū": "14567",
+    "ū": "1567",
+    "Ŭ": "045678",
+    "ŭ": "05678",
+    "Ů": "0456",
+    "ů": "056",
+    "Ű": "1456",
+    "ű": "156",
+    "Ų": "4567",
+    "ų": "567",
+    "Ŵ": "12345",
+    "ŵ": "1234",
+    "Ŷ": "12358",
+    "ŷ": "1235",
+    "Ÿ": "02578",
+    "Ź": "0125",
+    "ź": "015",
+    "Ż": "01238",
+    "ż": "0138",
+    "Ž": "01237",
+    "ž": "0137",
+    "ſ": "067",
+    "Ʒ": "0238",
+    "Ǎ": "245678",
+    "ǎ": "25678",
+    "Ǔ": "134567",
+    "ǔ": "13567",
+    "Ǥ": "0124578",
+    "ǥ": "014578",
+    "Ǧ": "1234578",
+    "ǧ": "134578",
+    "Ǩ": "013457",
+    "ǩ": "03457",
+    "Ǯ": "02358",
+    "ǯ": "0358",
+    "Ǿ": "345678",
+    "ǿ": "34578",
+    "Ș": "1367",
+    "ș": "167",
+    "Ț": "02467",
+    "ț": "0267",
+    "Ȟ": "123578",
+    "ȟ": "12378",
+    "ȷ": "0467",
+    "ʒ": "038",
+    "ʻ": "023",
+    "ˆ": "135",
+    "ˇ": "357",
+    "˘": "035",
+    "˙": "0124",
+    "˚": "0235",
+    "˛": "3578",
+    "˜": "0237",
+    "˝": "1256",
+    "̀": "0234",
+    "́": "01256",
+    "̂": "1356",
+    "̃": "02345",
+    "̄": "0126",
+    "̆": "01345",
+    "̇": "0156",
+    "̈": "01234",
+    "̊": "01456",
+    "̋": "1236",
+    "̌": "02357",
+    "̦": "5678",
+    "̧": "35678",
+    "̨": "1678",
+    "Ẁ": "23456",
+    "ẁ": "2346",
+    "Ẃ": "24567",
+    "ẃ": "2467",
+    "Ẅ": "024578",
+    "ẅ": "02478",
+    "ẞ": "13467",
+    "Ẽ": "023478",
+    "ẽ": "02378",
+    "Ỳ": "02458",
+    "ỳ": "0245",
+    "–": "13457",
+    "—": "034568",
+    "‘": "0136",
+    "’": "1258",
+    "‚": "0367",
+    "“": "01346",
+    "”": "12458",
+    "„": "03467",
+    "•": "123457",
+    "…": "0678",
+    "\u2028": "",
+    "\u2029": "",
+    "‹": "0357",
+    "›": "2357",
+    "€": "034567",
+    "₹": "012358",
+    "™": "01258",
+    "−": "03458",
+    "◌": "0268"
+  },
+  "unencoded": {
+    "iogonek.dotless": "01468",
+    "i.loclTRK": "16",
+    "periodcentered.loclCAT": "13456",
+    "periodcentered.loclCAT.case": "123456",
+    "gravecomb.alt": "012346",
+    "circumflexcomb.alt": "01356",
+    "macroncomb.alt": "01236",
+    "brevecomb.alt": "012345",
+    "commaaccentcomb.alt": "15678",
+    "cedillacomb.alt": "235678",
+    "ogonekcomb.alt": "12678",
+    "gravecomb.circle": "02347",
+    "dotaccentcomb.circle": "01567",
+    "cedillacomb.circle": "0345678"
+  },
+  "contextual_mark_variants": {
+    "gravecomb": "gravecomb.alt",
+    "circumflexcomb": "circumflexcomb.alt",
+    "macroncomb": "macroncomb.alt",
+    "brevecomb": "brevecomb.alt",
+    "commaaccentcomb": "commaaccentcomb.alt",
+    "cedillacomb": "cedillacomb.alt",
+    "ogonekcomb": "ogonekcomb.alt"
+  },
+  "circle_mark_variants": {
+    "gravecomb": "gravecomb.circle",
+    "dotaccentcomb": "dotaccentcomb.circle",
+    "cedillacomb": "cedillacomb.circle"
+  },
+  "core_roles": {
+    ".notdef": ".notdef",
+    "caroncomb.alt": "caroncomb.alt",
+    "idotaccent": "i.loclTRK",
+    "periodcentered.loclCAT": "periodcentered.loclCAT",
+    "periodcentered.loclCAT.case": "periodcentered.loclCAT.case"
+  },
+  "reference_blobs": {
+    "stub": "f04ffb0efa4311a3a3ed9e73a0e32c14d4c044ee",
+    "names": "f910c8e3e0bebd228e3ce8ddb147d94317f86768",
+    "production_names": "f2523a4f9c249652462db866e669209e90dd633c"
+  },
+  "localized": {
+    "language_systems": [
+      "AZE",
+      "CRT",
+      "KAZ",
+      "TAT",
+      "TRK",
+      "ROM",
+      "MOL",
+      "CAT"
+    ],
+    "positions": {
+      "i.loclTRK": "16",
+      "periodcentered.loclCAT": "13456",
+      "periodcentered.loclCAT.case": "123456"
+    },
+    "aliases": {
+      "i.loclTRK": "i"
+    }
+  },
+  "component_pip": {
+    "caroncomb.alt": "7"
+  },
+  "us": {
+    "a": "A",
+    "b": "B",
+    "c": "C",
+    "d": "D",
+    "e": "E",
+    "f": "F",
+    "g": "G",
+    "h": "H",
+    "i": "I",
+    "j": "J",
+    "k": "K",
+    "l": "L",
+    "m": "M",
+    "n": "N",
+    "o": "O",
+    "p": "P",
+    "q": "Q",
+    "r": "R",
+    "s": "S",
+    "t": "T",
+    "u": "U",
+    "v": "V",
+    "w": "W",
+    "x": "X",
+    "y": "Y",
+    "z": "Z",
+    "1": "!",
+    "2": "@",
+    "3": "#",
+    "4": "$",
+    "5": "%",
+    "6": "^",
+    "7": "&",
+    "8": "*",
+    "9": "(",
+    "0": ")",
+    "`": "~",
+    "-": "_",
+    "=": "+",
+    "[": "{",
+    "]": "}",
+    "\\": "|",
+    ";": ":",
+    "'": "\"",
+    ",": "<",
+    ".": ">",
+    "/": "?"
+  },
+  "case_pairs": {
+    "a": "A",
+    "b": "B",
+    "c": "C",
+    "d": "D",
+    "e": "E",
+    "f": "F",
+    "g": "G",
+    "h": "H",
+    "i": "I",
+    "j": "J",
+    "k": "K",
+    "l": "L",
+    "m": "M",
+    "n": "N",
+    "o": "O",
+    "p": "P",
+    "q": "Q",
+    "r": "R",
+    "s": "S",
+    "t": "T",
+    "u": "U",
+    "v": "V",
+    "w": "W",
+    "x": "X",
+    "y": "Y",
+    "z": "Z",
+    "ß": "ẞ",
+    "à": "À",
+    "á": "Á",
+    "â": "Â",
+    "ã": "Ã",
+    "ä": "Ä",
+    "å": "Å",
+    "æ": "Æ",
+    "ç": "Ç",
+    "è": "È",
+    "é": "É",
+    "ê": "Ê",
+    "ë": "Ë",
+    "ì": "Ì",
+    "í": "Í",
+    "î": "Î",
+    "ï": "Ï",
+    "ð": "Ð",
+    "ñ": "Ñ",
+    "ò": "Ò",
+    "ó": "Ó",
+    "ô": "Ô",
+    "õ": "Õ",
+    "ö": "Ö",
+    "ø": "Ø",
+    "ù": "Ù",
+    "ú": "Ú",
+    "û": "Û",
+    "ü": "Ü",
+    "ý": "Ý",
+    "þ": "Þ",
+    "ÿ": "Ÿ",
+    "ā": "Ā",
+    "ă": "Ă",
+    "ą": "Ą",
+    "ć": "Ć",
+    "ċ": "Ċ",
+    "č": "Č",
+    "ď": "Ď",
+    "đ": "Đ",
+    "ē": "Ē",
+    "ĕ": "Ĕ",
+    "ė": "Ė",
+    "ę": "Ę",
+    "ě": "Ě",
+    "ğ": "Ğ",
+    "ġ": "Ġ",
+    "ģ": "Ģ",
+    "ħ": "Ħ",
+    "ĩ": "Ĩ",
+    "ī": "Ī",
+    "ĭ": "Ĭ",
+    "į": "Į",
+    "ĳ": "Ĳ",
+    "ķ": "Ķ",
+    "ĺ": "Ĺ",
+    "ļ": "Ļ",
+    "ľ": "Ľ",
+    "ŀ": "Ŀ",
+    "ł": "Ł",
+    "ń": "Ń",
+    "ņ": "Ņ",
+    "ň": "Ň",
+    "ŋ": "Ŋ",
+    "ō": "Ō",
+    "ŏ": "Ŏ",
+    "ő": "Ő",
+    "œ": "Œ",
+    "ŕ": "Ŕ",
+    "ŗ": "Ŗ",
+    "ř": "Ř",
+    "ś": "Ś",
+    "ŝ": "Ŝ",
+    "ş": "Ş",
+    "š": "Š",
+    "ţ": "Ţ",
+    "ť": "Ť",
+    "ŧ": "Ŧ",
+    "ũ": "Ũ",
+    "ū": "Ū",
+    "ŭ": "Ŭ",
+    "ů": "Ů",
+    "ű": "Ű",
+    "ų": "Ų",
+    "ŵ": "Ŵ",
+    "ŷ": "Ŷ",
+    "ź": "Ź",
+    "ż": "Ż",
+    "ž": "Ž",
+    "ǎ": "Ǎ",
+    "ǔ": "Ǔ",
+    "ǥ": "Ǥ",
+    "ǧ": "Ǧ",
+    "ǩ": "Ǩ",
+    "ǯ": "Ǯ",
+    "ǿ": "Ǿ",
+    "ș": "Ș",
+    "ț": "Ț",
+    "ȟ": "Ȟ",
+    "ʒ": "Ʒ",
+    "ẁ": "Ẁ",
+    "ẃ": "Ẃ",
+    "ẅ": "Ẅ",
+    "ẽ": "Ẽ",
+    "ỳ": "Ỳ"
+  },
+  "records": {
+    "U+0020": {
+      "codepoint": "U+0020",
+      "character": " ",
+      "name": "SPACE",
+      "glyph": "space",
+      "positions": "",
+      "kind": "space",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0021": {
+      "codepoint": "U+0021",
+      "character": "!",
+      "name": "EXCLAMATION MARK",
+      "glyph": "exclam",
+      "positions": "045",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0022": {
+      "codepoint": "U+0022",
+      "character": "\"",
+      "name": "QUOTATION MARK",
+      "glyph": "quotedbl",
+      "positions": "1245",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0023": {
+      "codepoint": "U+0023",
+      "character": "#",
+      "name": "NUMBER SIGN",
+      "glyph": "numbersign",
+      "positions": "345",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0024": {
+      "codepoint": "U+0024",
+      "character": "$",
+      "name": "DOLLAR SIGN",
+      "glyph": "dollar",
+      "positions": "013",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0025": {
+      "codepoint": "U+0025",
+      "character": "%",
+      "name": "PERCENT SIGN",
+      "glyph": "percent",
+      "positions": "348",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0026": {
+      "codepoint": "U+0026",
+      "character": "&",
+      "name": "AMPERSAND",
+      "glyph": "ampersand",
+      "positions": "467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0027": {
+      "codepoint": "U+0027",
+      "character": "'",
+      "name": "APOSTROPHE",
+      "glyph": "quotesingle",
+      "positions": "2",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0028": {
+      "codepoint": "U+0028",
+      "character": "(",
+      "name": "LEFT PARENTHESIS",
+      "glyph": "parenleft",
+      "positions": "457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0029": {
+      "codepoint": "U+0029",
+      "character": ")",
+      "name": "RIGHT PARENTHESIS",
+      "glyph": "parenright",
+      "positions": "347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002A": {
+      "codepoint": "U+002A",
+      "character": "*",
+      "name": "ASTERISK",
+      "glyph": "asterisk",
+      "positions": "478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002B": {
+      "codepoint": "U+002B",
+      "character": "+",
+      "name": "PLUS SIGN",
+      "glyph": "plus",
+      "positions": "1357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002C": {
+      "codepoint": "U+002C",
+      "character": ",",
+      "name": "COMMA",
+      "glyph": "comma",
+      "positions": "6",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002D": {
+      "codepoint": "U+002D",
+      "character": "-",
+      "name": "HYPHEN-MINUS",
+      "glyph": "hyphen",
+      "positions": "4",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002E": {
+      "codepoint": "U+002E",
+      "character": ".",
+      "name": "FULL STOP",
+      "glyph": "period",
+      "positions": "8",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+002F": {
+      "codepoint": "U+002F",
+      "character": "/",
+      "name": "SOLIDUS",
+      "glyph": "slash",
+      "positions": "126",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0030": {
+      "codepoint": "U+0030",
+      "character": "0",
+      "name": "DIGIT ZERO",
+      "glyph": "zero",
+      "positions": "37",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0031": {
+      "codepoint": "U+0031",
+      "character": "1",
+      "name": "DIGIT ONE",
+      "glyph": "one",
+      "positions": "05",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0032": {
+      "codepoint": "U+0032",
+      "character": "2",
+      "name": "DIGIT TWO",
+      "glyph": "two",
+      "positions": "26",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0033": {
+      "codepoint": "U+0033",
+      "character": "3",
+      "name": "DIGIT THREE",
+      "glyph": "three",
+      "positions": "35",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0034": {
+      "codepoint": "U+0034",
+      "character": "4",
+      "name": "DIGIT FOUR",
+      "glyph": "four",
+      "positions": "03",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0035": {
+      "codepoint": "U+0035",
+      "character": "5",
+      "name": "DIGIT FIVE",
+      "glyph": "five",
+      "positions": "38",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0036": {
+      "codepoint": "U+0036",
+      "character": "6",
+      "name": "DIGIT SIX",
+      "glyph": "six",
+      "positions": "45",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0037": {
+      "codepoint": "U+0037",
+      "character": "7",
+      "name": "DIGIT SEVEN",
+      "glyph": "seven",
+      "positions": "47",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0038": {
+      "codepoint": "U+0038",
+      "character": "8",
+      "name": "DIGIT EIGHT",
+      "glyph": "eight",
+      "positions": "48",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0039": {
+      "codepoint": "U+0039",
+      "character": "9",
+      "name": "DIGIT NINE",
+      "glyph": "nine",
+      "positions": "57",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003A": {
+      "codepoint": "U+003A",
+      "character": ":",
+      "name": "COLON",
+      "glyph": "colon",
+      "positions": "3457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003B": {
+      "codepoint": "U+003B",
+      "character": ";",
+      "name": "SEMICOLON",
+      "glyph": "semicolon",
+      "positions": "7",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003C": {
+      "codepoint": "U+003C",
+      "character": "<",
+      "name": "LESS-THAN SIGN",
+      "glyph": "less",
+      "positions": "2468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003D": {
+      "codepoint": "U+003D",
+      "character": "=",
+      "name": "EQUALS SIGN",
+      "glyph": "equal",
+      "positions": "1",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003E": {
+      "codepoint": "U+003E",
+      "character": ">",
+      "name": "GREATER-THAN SIGN",
+      "glyph": "greater",
+      "positions": "0468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+003F": {
+      "codepoint": "U+003F",
+      "character": "?",
+      "name": "QUESTION MARK",
+      "glyph": "question",
+      "positions": "1246",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0040": {
+      "codepoint": "U+0040",
+      "character": "@",
+      "name": "COMMERCIAL AT",
+      "glyph": "at",
+      "positions": "246",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0041": {
+      "codepoint": "U+0041",
+      "character": "A",
+      "name": "LATIN CAPITAL LETTER A",
+      "glyph": "A",
+      "positions": "468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0042": {
+      "codepoint": "U+0042",
+      "character": "B",
+      "name": "LATIN CAPITAL LETTER B",
+      "glyph": "B",
+      "positions": "134",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0043": {
+      "codepoint": "U+0043",
+      "character": "C",
+      "name": "LATIN CAPITAL LETTER C",
+      "glyph": "C",
+      "positions": "147",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0044": {
+      "codepoint": "U+0044",
+      "character": "D",
+      "name": "LATIN CAPITAL LETTER D",
+      "glyph": "D",
+      "positions": "048",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0045": {
+      "codepoint": "U+0045",
+      "character": "E",
+      "name": "LATIN CAPITAL LETTER E",
+      "glyph": "E",
+      "positions": "248",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0046": {
+      "codepoint": "U+0046",
+      "character": "F",
+      "name": "LATIN CAPITAL LETTER F",
+      "glyph": "F",
+      "positions": "578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0047": {
+      "codepoint": "U+0047",
+      "character": "G",
+      "name": "LATIN CAPITAL LETTER G",
+      "glyph": "G",
+      "positions": "124",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0048": {
+      "codepoint": "U+0048",
+      "character": "H",
+      "name": "LATIN CAPITAL LETTER H",
+      "glyph": "H",
+      "positions": "125",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0049": {
+      "codepoint": "U+0049",
+      "character": "I",
+      "name": "LATIN CAPITAL LETTER I",
+      "glyph": "I",
+      "positions": "146",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004A": {
+      "codepoint": "U+004A",
+      "character": "J",
+      "name": "LATIN CAPITAL LETTER J",
+      "glyph": "J",
+      "positions": "346",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004B": {
+      "codepoint": "U+004B",
+      "character": "K",
+      "name": "LATIN CAPITAL LETTER K",
+      "glyph": "K",
+      "positions": "014",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004C": {
+      "codepoint": "U+004C",
+      "character": "L",
+      "name": "LATIN CAPITAL LETTER L",
+      "glyph": "L",
+      "positions": "234",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004D": {
+      "codepoint": "U+004D",
+      "character": "M",
+      "name": "LATIN CAPITAL LETTER M",
+      "glyph": "M",
+      "positions": "024",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004E": {
+      "codepoint": "U+004E",
+      "character": "N",
+      "name": "LATIN CAPITAL LETTER N",
+      "glyph": "N",
+      "positions": "047",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+004F": {
+      "codepoint": "U+004F",
+      "character": "O",
+      "name": "LATIN CAPITAL LETTER O",
+      "glyph": "O",
+      "positions": "678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0050": {
+      "codepoint": "U+0050",
+      "character": "P",
+      "name": "LATIN CAPITAL LETTER P",
+      "glyph": "P",
+      "positions": "247",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0051": {
+      "codepoint": "U+0051",
+      "character": "Q",
+      "name": "LATIN CAPITAL LETTER Q",
+      "glyph": "Q",
+      "positions": "148",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0052": {
+      "codepoint": "U+0052",
+      "character": "R",
+      "name": "LATIN CAPITAL LETTER R",
+      "glyph": "R",
+      "positions": "036",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0053": {
+      "codepoint": "U+0053",
+      "character": "S",
+      "name": "LATIN CAPITAL LETTER S",
+      "glyph": "S",
+      "positions": "367",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0054": {
+      "codepoint": "U+0054",
+      "character": "T",
+      "name": "LATIN CAPITAL LETTER T",
+      "glyph": "T",
+      "positions": "046",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0055": {
+      "codepoint": "U+0055",
+      "character": "U",
+      "name": "LATIN CAPITAL LETTER U",
+      "glyph": "U",
+      "positions": "456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0056": {
+      "codepoint": "U+0056",
+      "character": "V",
+      "name": "LATIN CAPITAL LETTER V",
+      "glyph": "V",
+      "positions": "034",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0057": {
+      "codepoint": "U+0057",
+      "character": "W",
+      "name": "LATIN CAPITAL LETTER W",
+      "glyph": "W",
+      "positions": "245",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0058": {
+      "codepoint": "U+0058",
+      "character": "X",
+      "name": "LATIN CAPITAL LETTER X",
+      "glyph": "X",
+      "positions": "145",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0059": {
+      "codepoint": "U+0059",
+      "character": "Y",
+      "name": "LATIN CAPITAL LETTER Y",
+      "glyph": "Y",
+      "positions": "258",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005A": {
+      "codepoint": "U+005A",
+      "character": "Z",
+      "name": "LATIN CAPITAL LETTER Z",
+      "glyph": "Z",
+      "positions": "012",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005B": {
+      "codepoint": "U+005B",
+      "character": "[",
+      "name": "LEFT SQUARE BRACKET",
+      "glyph": "bracketleft",
+      "positions": "3",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005C": {
+      "codepoint": "U+005C",
+      "character": "\\",
+      "name": "REVERSE SOLIDUS",
+      "glyph": "backslash",
+      "positions": "018",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005D": {
+      "codepoint": "U+005D",
+      "character": "]",
+      "name": "RIGHT SQUARE BRACKET",
+      "glyph": "bracketright",
+      "positions": "5",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005E": {
+      "codepoint": "U+005E",
+      "character": "^",
+      "name": "CIRCUMFLEX ACCENT",
+      "glyph": "asciicircum",
+      "positions": "458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+005F": {
+      "codepoint": "U+005F",
+      "character": "_",
+      "name": "LOW LINE",
+      "glyph": "underscore",
+      "positions": "4678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0060": {
+      "codepoint": "U+0060",
+      "character": "`",
+      "name": "GRAVE ACCENT",
+      "glyph": "grave",
+      "positions": "0",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0061": {
+      "codepoint": "U+0061",
+      "character": "a",
+      "name": "LATIN SMALL LETTER A",
+      "glyph": "a",
+      "positions": "68",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0062": {
+      "codepoint": "U+0062",
+      "character": "b",
+      "name": "LATIN SMALL LETTER B",
+      "glyph": "b",
+      "positions": "13",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0063": {
+      "codepoint": "U+0063",
+      "character": "c",
+      "name": "LATIN SMALL LETTER C",
+      "glyph": "c",
+      "positions": "17",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0064": {
+      "codepoint": "U+0064",
+      "character": "d",
+      "name": "LATIN SMALL LETTER D",
+      "glyph": "d",
+      "positions": "08",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0065": {
+      "codepoint": "U+0065",
+      "character": "e",
+      "name": "LATIN SMALL LETTER E",
+      "glyph": "e",
+      "positions": "28",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0066": {
+      "codepoint": "U+0066",
+      "character": "f",
+      "name": "LATIN SMALL LETTER F",
+      "glyph": "f",
+      "positions": "58",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0067": {
+      "codepoint": "U+0067",
+      "character": "g",
+      "name": "LATIN SMALL LETTER G",
+      "glyph": "g",
+      "positions": "14",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0068": {
+      "codepoint": "U+0068",
+      "character": "h",
+      "name": "LATIN SMALL LETTER H",
+      "glyph": "h",
+      "positions": "12",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0069": {
+      "codepoint": "U+0069",
+      "character": "i",
+      "name": "LATIN SMALL LETTER I",
+      "glyph": "i",
+      "positions": "16",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006A": {
+      "codepoint": "U+006A",
+      "character": "j",
+      "name": "LATIN SMALL LETTER J",
+      "glyph": "j",
+      "positions": "46",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006B": {
+      "codepoint": "U+006B",
+      "character": "k",
+      "name": "LATIN SMALL LETTER K",
+      "glyph": "k",
+      "positions": "04",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006C": {
+      "codepoint": "U+006C",
+      "character": "l",
+      "name": "LATIN SMALL LETTER L",
+      "glyph": "l",
+      "positions": "23",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006D": {
+      "codepoint": "U+006D",
+      "character": "m",
+      "name": "LATIN SMALL LETTER M",
+      "glyph": "m",
+      "positions": "02",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006E": {
+      "codepoint": "U+006E",
+      "character": "n",
+      "name": "LATIN SMALL LETTER N",
+      "glyph": "n",
+      "positions": "07",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+006F": {
+      "codepoint": "U+006F",
+      "character": "o",
+      "name": "LATIN SMALL LETTER O",
+      "glyph": "o",
+      "positions": "78",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0070": {
+      "codepoint": "U+0070",
+      "character": "p",
+      "name": "LATIN SMALL LETTER P",
+      "glyph": "p",
+      "positions": "27",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0071": {
+      "codepoint": "U+0071",
+      "character": "q",
+      "name": "LATIN SMALL LETTER Q",
+      "glyph": "q",
+      "positions": "18",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0072": {
+      "codepoint": "U+0072",
+      "character": "r",
+      "name": "LATIN SMALL LETTER R",
+      "glyph": "r",
+      "positions": "36",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0073": {
+      "codepoint": "U+0073",
+      "character": "s",
+      "name": "LATIN SMALL LETTER S",
+      "glyph": "s",
+      "positions": "67",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0074": {
+      "codepoint": "U+0074",
+      "character": "t",
+      "name": "LATIN SMALL LETTER T",
+      "glyph": "t",
+      "positions": "06",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0075": {
+      "codepoint": "U+0075",
+      "character": "u",
+      "name": "LATIN SMALL LETTER U",
+      "glyph": "u",
+      "positions": "56",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0076": {
+      "codepoint": "U+0076",
+      "character": "v",
+      "name": "LATIN SMALL LETTER V",
+      "glyph": "v",
+      "positions": "34",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0077": {
+      "codepoint": "U+0077",
+      "character": "w",
+      "name": "LATIN SMALL LETTER W",
+      "glyph": "w",
+      "positions": "24",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0078": {
+      "codepoint": "U+0078",
+      "character": "x",
+      "name": "LATIN SMALL LETTER X",
+      "glyph": "x",
+      "positions": "15",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0079": {
+      "codepoint": "U+0079",
+      "character": "y",
+      "name": "LATIN SMALL LETTER Y",
+      "glyph": "y",
+      "positions": "25",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+007A": {
+      "codepoint": "U+007A",
+      "character": "z",
+      "name": "LATIN SMALL LETTER Z",
+      "glyph": "z",
+      "positions": "01",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+007B": {
+      "codepoint": "U+007B",
+      "character": "{",
+      "name": "LEFT CURLY BRACKET",
+      "glyph": "braceleft",
+      "positions": "0346",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+007C": {
+      "codepoint": "U+007C",
+      "character": "|",
+      "name": "VERTICAL LINE",
+      "glyph": "bar",
+      "positions": "0148",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+007D": {
+      "codepoint": "U+007D",
+      "character": "}",
+      "name": "RIGHT CURLY BRACKET",
+      "glyph": "braceright",
+      "positions": "2458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+007E": {
+      "codepoint": "U+007E",
+      "character": "~",
+      "name": "TILDE",
+      "glyph": "asciitilde",
+      "positions": "0134",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A0": {
+      "codepoint": "U+00A0",
+      "character": " ",
+      "name": "NO-BREAK SPACE",
+      "glyph": "uni00A0",
+      "positions": "",
+      "kind": "space",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A1": {
+      "codepoint": "U+00A1",
+      "character": "¡",
+      "name": "INVERTED EXCLAMATION MARK",
+      "glyph": "exclamdown",
+      "positions": "0457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A2": {
+      "codepoint": "U+00A2",
+      "character": "¢",
+      "name": "CENT SIGN",
+      "glyph": "cent",
+      "positions": "01347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A3": {
+      "codepoint": "U+00A3",
+      "character": "£",
+      "name": "POUND SIGN",
+      "glyph": "sterling",
+      "positions": "03478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A5": {
+      "codepoint": "U+00A5",
+      "character": "¥",
+      "name": "YEN SIGN",
+      "glyph": "yen",
+      "positions": "02457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A7": {
+      "codepoint": "U+00A7",
+      "character": "§",
+      "name": "SECTION SIGN",
+      "glyph": "section",
+      "positions": "01478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A8": {
+      "codepoint": "U+00A8",
+      "character": "¨",
+      "name": "DIAERESIS",
+      "glyph": "dieresis",
+      "positions": "025",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00A9": {
+      "codepoint": "U+00A9",
+      "character": "©",
+      "name": "COPYRIGHT SIGN",
+      "glyph": "copyright",
+      "positions": "023568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00AA": {
+      "codepoint": "U+00AA",
+      "character": "ª",
+      "name": "FEMININE ORDINAL INDICATOR",
+      "glyph": "ordfeminine",
+      "positions": "0168",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00AB": {
+      "codepoint": "U+00AB",
+      "character": "«",
+      "name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "glyph": "guillemotleft",
+      "positions": "01357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00AE": {
+      "codepoint": "U+00AE",
+      "character": "®",
+      "name": "REGISTERED SIGN",
+      "glyph": "registered",
+      "positions": "01245",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00AF": {
+      "codepoint": "U+00AF",
+      "character": "¯",
+      "name": "MACRON",
+      "glyph": "macron",
+      "positions": "0127",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00B0": {
+      "codepoint": "U+00B0",
+      "character": "°",
+      "name": "DEGREE SIGN",
+      "glyph": "degree",
+      "positions": "01235",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00B4": {
+      "codepoint": "U+00B4",
+      "character": "´",
+      "name": "ACUTE ACCENT",
+      "glyph": "acute",
+      "positions": "0258",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00B6": {
+      "codepoint": "U+00B6",
+      "character": "¶",
+      "name": "PILCROW SIGN",
+      "glyph": "paragraph",
+      "positions": "012457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00B7": {
+      "codepoint": "U+00B7",
+      "character": "·",
+      "name": "MIDDLE DOT",
+      "glyph": "periodcentered",
+      "positions": "1345",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00B8": {
+      "codepoint": "U+00B8",
+      "character": "¸",
+      "name": "CEDILLA",
+      "glyph": "cedilla",
+      "positions": "3567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00BA": {
+      "codepoint": "U+00BA",
+      "character": "º",
+      "name": "MASCULINE ORDINAL INDICATOR",
+      "glyph": "ordmasculine",
+      "positions": "0178",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00BB": {
+      "codepoint": "U+00BB",
+      "character": "»",
+      "name": "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "glyph": "guillemotright",
+      "positions": "12357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00BF": {
+      "codepoint": "U+00BF",
+      "character": "¿",
+      "name": "INVERTED QUESTION MARK",
+      "glyph": "questiondown",
+      "positions": "234678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00C0": {
+      "codepoint": "U+00C0",
+      "character": "À",
+      "name": "LATIN CAPITAL LETTER A WITH GRAVE",
+      "glyph": "Agrave",
+      "positions": "03468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0300"
+      ]
+    },
+    "U+00C1": {
+      "codepoint": "U+00C1",
+      "character": "Á",
+      "name": "LATIN CAPITAL LETTER A WITH ACUTE",
+      "glyph": "Aacute",
+      "positions": "24568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0301"
+      ]
+    },
+    "U+00C2": {
+      "codepoint": "U+00C2",
+      "character": "Â",
+      "name": "LATIN CAPITAL LETTER A WITH CIRCUMFLEX",
+      "glyph": "Acircumflex",
+      "positions": "13468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0302"
+      ]
+    },
+    "U+00C3": {
+      "codepoint": "U+00C3",
+      "character": "Ã",
+      "name": "LATIN CAPITAL LETTER A WITH TILDE",
+      "glyph": "Atilde",
+      "positions": "04568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0303"
+      ]
+    },
+    "U+00C4": {
+      "codepoint": "U+00C4",
+      "character": "Ä",
+      "name": "LATIN CAPITAL LETTER A WITH DIAERESIS",
+      "glyph": "Adieresis",
+      "positions": "024568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0308"
+      ]
+    },
+    "U+00C5": {
+      "codepoint": "U+00C5",
+      "character": "Å",
+      "name": "LATIN CAPITAL LETTER A WITH RING ABOVE",
+      "glyph": "Aring",
+      "positions": "14568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+030A"
+      ]
+    },
+    "U+00C6": {
+      "codepoint": "U+00C6",
+      "character": "Æ",
+      "name": "LATIN CAPITAL LETTER AE",
+      "glyph": "AE",
+      "positions": "4568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00C7": {
+      "codepoint": "U+00C7",
+      "character": "Ç",
+      "name": "LATIN CAPITAL LETTER C WITH CEDILLA",
+      "glyph": "Ccedilla",
+      "positions": "1347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0043",
+        "U+0327"
+      ]
+    },
+    "U+00C8": {
+      "codepoint": "U+00C8",
+      "character": "È",
+      "name": "LATIN CAPITAL LETTER E WITH GRAVE",
+      "glyph": "Egrave",
+      "positions": "23468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0300"
+      ]
+    },
+    "U+00C9": {
+      "codepoint": "U+00C9",
+      "character": "É",
+      "name": "LATIN CAPITAL LETTER E WITH ACUTE",
+      "glyph": "Eacute",
+      "positions": "24578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0301"
+      ]
+    },
+    "U+00CA": {
+      "codepoint": "U+00CA",
+      "character": "Ê",
+      "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX",
+      "glyph": "Ecircumflex",
+      "positions": "12348",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0302"
+      ]
+    },
+    "U+00CB": {
+      "codepoint": "U+00CB",
+      "character": "Ë",
+      "name": "LATIN CAPITAL LETTER E WITH DIAERESIS",
+      "glyph": "Edieresis",
+      "positions": "0248",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0308"
+      ]
+    },
+    "U+00CC": {
+      "codepoint": "U+00CC",
+      "character": "Ì",
+      "name": "LATIN CAPITAL LETTER I WITH GRAVE",
+      "glyph": "Igrave",
+      "positions": "013468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0300"
+      ]
+    },
+    "U+00CD": {
+      "codepoint": "U+00CD",
+      "character": "Í",
+      "name": "LATIN CAPITAL LETTER I WITH ACUTE",
+      "glyph": "Iacute",
+      "positions": "124567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0301"
+      ]
+    },
+    "U+00CE": {
+      "codepoint": "U+00CE",
+      "character": "Î",
+      "name": "LATIN CAPITAL LETTER I WITH CIRCUMFLEX",
+      "glyph": "Icircumflex",
+      "positions": "1346",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0302"
+      ]
+    },
+    "U+00CF": {
+      "codepoint": "U+00CF",
+      "character": "Ï",
+      "name": "LATIN CAPITAL LETTER I WITH DIAERESIS",
+      "glyph": "Idieresis",
+      "positions": "12467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0308"
+      ]
+    },
+    "U+00D0": {
+      "codepoint": "U+00D0",
+      "character": "Ð",
+      "name": "LATIN CAPITAL LETTER ETH",
+      "glyph": "Eth",
+      "positions": "0458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00D1": {
+      "codepoint": "U+00D1",
+      "character": "Ñ",
+      "name": "LATIN CAPITAL LETTER N WITH TILDE",
+      "glyph": "Ntilde",
+      "positions": "0247",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004E",
+        "U+0303"
+      ]
+    },
+    "U+00D2": {
+      "codepoint": "U+00D2",
+      "character": "Ò",
+      "name": "LATIN CAPITAL LETTER O WITH GRAVE",
+      "glyph": "Ograve",
+      "positions": "03678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+0300"
+      ]
+    },
+    "U+00D3": {
+      "codepoint": "U+00D3",
+      "character": "Ó",
+      "name": "LATIN CAPITAL LETTER O WITH ACUTE",
+      "glyph": "Oacute",
+      "positions": "24678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+0301"
+      ]
+    },
+    "U+00D4": {
+      "codepoint": "U+00D4",
+      "character": "Ô",
+      "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX",
+      "glyph": "Ocircumflex",
+      "positions": "3678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+0302"
+      ]
+    },
+    "U+00D5": {
+      "codepoint": "U+00D5",
+      "character": "Õ",
+      "name": "LATIN CAPITAL LETTER O WITH TILDE",
+      "glyph": "Otilde",
+      "positions": "23678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+0303"
+      ]
+    },
+    "U+00D6": {
+      "codepoint": "U+00D6",
+      "character": "Ö",
+      "name": "LATIN CAPITAL LETTER O WITH DIAERESIS",
+      "glyph": "Odieresis",
+      "positions": "02678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+0308"
+      ]
+    },
+    "U+00D7": {
+      "codepoint": "U+00D7",
+      "character": "×",
+      "name": "MULTIPLICATION SIGN",
+      "glyph": "multiply",
+      "positions": "02468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00D8": {
+      "codepoint": "U+00D8",
+      "character": "Ø",
+      "name": "LATIN CAPITAL LETTER O WITH STROKE",
+      "glyph": "Oslash",
+      "positions": "34678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00D9": {
+      "codepoint": "U+00D9",
+      "character": "Ù",
+      "name": "LATIN CAPITAL LETTER U WITH GRAVE",
+      "glyph": "Ugrave",
+      "positions": "03456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0300"
+      ]
+    },
+    "U+00DA": {
+      "codepoint": "U+00DA",
+      "character": "Ú",
+      "name": "LATIN CAPITAL LETTER U WITH ACUTE",
+      "glyph": "Uacute",
+      "positions": "2456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0301"
+      ]
+    },
+    "U+00DB": {
+      "codepoint": "U+00DB",
+      "character": "Û",
+      "name": "LATIN CAPITAL LETTER U WITH CIRCUMFLEX",
+      "glyph": "Ucircumflex",
+      "positions": "3456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0302"
+      ]
+    },
+    "U+00DC": {
+      "codepoint": "U+00DC",
+      "character": "Ü",
+      "name": "LATIN CAPITAL LETTER U WITH DIAERESIS",
+      "glyph": "Udieresis",
+      "positions": "02456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0308"
+      ]
+    },
+    "U+00DD": {
+      "codepoint": "U+00DD",
+      "character": "Ý",
+      "name": "LATIN CAPITAL LETTER Y WITH ACUTE",
+      "glyph": "Yacute",
+      "positions": "12578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0059",
+        "U+0301"
+      ]
+    },
+    "U+00DE": {
+      "codepoint": "U+00DE",
+      "character": "Þ",
+      "name": "LATIN CAPITAL LETTER THORN",
+      "glyph": "Thorn",
+      "positions": "2457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00DF": {
+      "codepoint": "U+00DF",
+      "character": "ß",
+      "name": "LATIN SMALL LETTER SHARP S",
+      "glyph": "germandbls",
+      "positions": "1467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00E0": {
+      "codepoint": "U+00E0",
+      "character": "à",
+      "name": "LATIN SMALL LETTER A WITH GRAVE",
+      "glyph": "agrave",
+      "positions": "0368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0300"
+      ]
+    },
+    "U+00E1": {
+      "codepoint": "U+00E1",
+      "character": "á",
+      "name": "LATIN SMALL LETTER A WITH ACUTE",
+      "glyph": "aacute",
+      "positions": "2568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0301"
+      ]
+    },
+    "U+00E2": {
+      "codepoint": "U+00E2",
+      "character": "â",
+      "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX",
+      "glyph": "acircumflex",
+      "positions": "1368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0302"
+      ]
+    },
+    "U+00E3": {
+      "codepoint": "U+00E3",
+      "character": "ã",
+      "name": "LATIN SMALL LETTER A WITH TILDE",
+      "glyph": "atilde",
+      "positions": "0568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0303"
+      ]
+    },
+    "U+00E4": {
+      "codepoint": "U+00E4",
+      "character": "ä",
+      "name": "LATIN SMALL LETTER A WITH DIAERESIS",
+      "glyph": "adieresis",
+      "positions": "02568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0308"
+      ]
+    },
+    "U+00E5": {
+      "codepoint": "U+00E5",
+      "character": "å",
+      "name": "LATIN SMALL LETTER A WITH RING ABOVE",
+      "glyph": "aring",
+      "positions": "1568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+030A"
+      ]
+    },
+    "U+00E6": {
+      "codepoint": "U+00E6",
+      "character": "æ",
+      "name": "LATIN SMALL LETTER AE",
+      "glyph": "ae",
+      "positions": "568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00E7": {
+      "codepoint": "U+00E7",
+      "character": "ç",
+      "name": "LATIN SMALL LETTER C WITH CEDILLA",
+      "glyph": "ccedilla",
+      "positions": "137",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0063",
+        "U+0327"
+      ]
+    },
+    "U+00E8": {
+      "codepoint": "U+00E8",
+      "character": "è",
+      "name": "LATIN SMALL LETTER E WITH GRAVE",
+      "glyph": "egrave",
+      "positions": "2368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0300"
+      ]
+    },
+    "U+00E9": {
+      "codepoint": "U+00E9",
+      "character": "é",
+      "name": "LATIN SMALL LETTER E WITH ACUTE",
+      "glyph": "eacute",
+      "positions": "2578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0301"
+      ]
+    },
+    "U+00EA": {
+      "codepoint": "U+00EA",
+      "character": "ê",
+      "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX",
+      "glyph": "ecircumflex",
+      "positions": "1238",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0302"
+      ]
+    },
+    "U+00EB": {
+      "codepoint": "U+00EB",
+      "character": "ë",
+      "name": "LATIN SMALL LETTER E WITH DIAERESIS",
+      "glyph": "edieresis",
+      "positions": "028",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0308"
+      ]
+    },
+    "U+00EC": {
+      "codepoint": "U+00EC",
+      "character": "ì",
+      "name": "LATIN SMALL LETTER I WITH GRAVE",
+      "glyph": "igrave",
+      "positions": "01368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0300"
+      ]
+    },
+    "U+00ED": {
+      "codepoint": "U+00ED",
+      "character": "í",
+      "name": "LATIN SMALL LETTER I WITH ACUTE",
+      "glyph": "iacute",
+      "positions": "12567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0301"
+      ]
+    },
+    "U+00EE": {
+      "codepoint": "U+00EE",
+      "character": "î",
+      "name": "LATIN SMALL LETTER I WITH CIRCUMFLEX",
+      "glyph": "icircumflex",
+      "positions": "136",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0302"
+      ]
+    },
+    "U+00EF": {
+      "codepoint": "U+00EF",
+      "character": "ï",
+      "name": "LATIN SMALL LETTER I WITH DIAERESIS",
+      "glyph": "idieresis",
+      "positions": "1267",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0308"
+      ]
+    },
+    "U+00F0": {
+      "codepoint": "U+00F0",
+      "character": "ð",
+      "name": "LATIN SMALL LETTER ETH",
+      "glyph": "eth",
+      "positions": "058",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00F1": {
+      "codepoint": "U+00F1",
+      "character": "ñ",
+      "name": "LATIN SMALL LETTER N WITH TILDE",
+      "glyph": "ntilde",
+      "positions": "027",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006E",
+        "U+0303"
+      ]
+    },
+    "U+00F2": {
+      "codepoint": "U+00F2",
+      "character": "ò",
+      "name": "LATIN SMALL LETTER O WITH GRAVE",
+      "glyph": "ograve",
+      "positions": "0378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+0300"
+      ]
+    },
+    "U+00F3": {
+      "codepoint": "U+00F3",
+      "character": "ó",
+      "name": "LATIN SMALL LETTER O WITH ACUTE",
+      "glyph": "oacute",
+      "positions": "2478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+0301"
+      ]
+    },
+    "U+00F4": {
+      "codepoint": "U+00F4",
+      "character": "ô",
+      "name": "LATIN SMALL LETTER O WITH CIRCUMFLEX",
+      "glyph": "ocircumflex",
+      "positions": "378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+0302"
+      ]
+    },
+    "U+00F5": {
+      "codepoint": "U+00F5",
+      "character": "õ",
+      "name": "LATIN SMALL LETTER O WITH TILDE",
+      "glyph": "otilde",
+      "positions": "2378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+0303"
+      ]
+    },
+    "U+00F6": {
+      "codepoint": "U+00F6",
+      "character": "ö",
+      "name": "LATIN SMALL LETTER O WITH DIAERESIS",
+      "glyph": "odieresis",
+      "positions": "0278",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+0308"
+      ]
+    },
+    "U+00F7": {
+      "codepoint": "U+00F7",
+      "character": "÷",
+      "name": "DIVISION SIGN",
+      "glyph": "divide",
+      "positions": "13578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00F8": {
+      "codepoint": "U+00F8",
+      "character": "ø",
+      "name": "LATIN SMALL LETTER O WITH STROKE",
+      "glyph": "oslash",
+      "positions": "3478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00F9": {
+      "codepoint": "U+00F9",
+      "character": "ù",
+      "name": "LATIN SMALL LETTER U WITH GRAVE",
+      "glyph": "ugrave",
+      "positions": "0356",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0300"
+      ]
+    },
+    "U+00FA": {
+      "codepoint": "U+00FA",
+      "character": "ú",
+      "name": "LATIN SMALL LETTER U WITH ACUTE",
+      "glyph": "uacute",
+      "positions": "256",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0301"
+      ]
+    },
+    "U+00FB": {
+      "codepoint": "U+00FB",
+      "character": "û",
+      "name": "LATIN SMALL LETTER U WITH CIRCUMFLEX",
+      "glyph": "ucircumflex",
+      "positions": "356",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0302"
+      ]
+    },
+    "U+00FC": {
+      "codepoint": "U+00FC",
+      "character": "ü",
+      "name": "LATIN SMALL LETTER U WITH DIAERESIS",
+      "glyph": "udieresis",
+      "positions": "0256",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0308"
+      ]
+    },
+    "U+00FD": {
+      "codepoint": "U+00FD",
+      "character": "ý",
+      "name": "LATIN SMALL LETTER Y WITH ACUTE",
+      "glyph": "yacute",
+      "positions": "1257",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0079",
+        "U+0301"
+      ]
+    },
+    "U+00FE": {
+      "codepoint": "U+00FE",
+      "character": "þ",
+      "name": "LATIN SMALL LETTER THORN",
+      "glyph": "thorn",
+      "positions": "257",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+00FF": {
+      "codepoint": "U+00FF",
+      "character": "ÿ",
+      "name": "LATIN SMALL LETTER Y WITH DIAERESIS",
+      "glyph": "ydieresis",
+      "positions": "0257",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0079",
+        "U+0308"
+      ]
+    },
+    "U+0100": {
+      "codepoint": "U+0100",
+      "character": "Ā",
+      "name": "LATIN CAPITAL LETTER A WITH MACRON",
+      "glyph": "Amacron",
+      "positions": "12468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0304"
+      ]
+    },
+    "U+0101": {
+      "codepoint": "U+0101",
+      "character": "ā",
+      "name": "LATIN SMALL LETTER A WITH MACRON",
+      "glyph": "amacron",
+      "positions": "1268",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0304"
+      ]
+    },
+    "U+0102": {
+      "codepoint": "U+0102",
+      "character": "Ă",
+      "name": "LATIN CAPITAL LETTER A WITH BREVE",
+      "glyph": "Abreve",
+      "positions": "34568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0306"
+      ]
+    },
+    "U+0103": {
+      "codepoint": "U+0103",
+      "character": "ă",
+      "name": "LATIN SMALL LETTER A WITH BREVE",
+      "glyph": "abreve",
+      "positions": "3568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0306"
+      ]
+    },
+    "U+0104": {
+      "codepoint": "U+0104",
+      "character": "Ą",
+      "name": "LATIN CAPITAL LETTER A WITH OGONEK",
+      "glyph": "Aogonek",
+      "positions": "3468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0041",
+        "U+0328"
+      ]
+    },
+    "U+0105": {
+      "codepoint": "U+0105",
+      "character": "ą",
+      "name": "LATIN SMALL LETTER A WITH OGONEK",
+      "glyph": "aogonek",
+      "positions": "368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0061",
+        "U+0328"
+      ]
+    },
+    "U+0106": {
+      "codepoint": "U+0106",
+      "character": "Ć",
+      "name": "LATIN CAPITAL LETTER C WITH ACUTE",
+      "glyph": "Cacute",
+      "positions": "1457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0043",
+        "U+0301"
+      ]
+    },
+    "U+0107": {
+      "codepoint": "U+0107",
+      "character": "ć",
+      "name": "LATIN SMALL LETTER C WITH ACUTE",
+      "glyph": "cacute",
+      "positions": "157",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0063",
+        "U+0301"
+      ]
+    },
+    "U+010A": {
+      "codepoint": "U+010A",
+      "character": "Ċ",
+      "name": "LATIN CAPITAL LETTER C WITH DOT ABOVE",
+      "glyph": "Cdotaccent",
+      "positions": "1478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0043",
+        "U+0307"
+      ]
+    },
+    "U+010B": {
+      "codepoint": "U+010B",
+      "character": "ċ",
+      "name": "LATIN SMALL LETTER C WITH DOT ABOVE",
+      "glyph": "cdotaccent",
+      "positions": "178",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0063",
+        "U+0307"
+      ]
+    },
+    "U+010C": {
+      "codepoint": "U+010C",
+      "character": "Č",
+      "name": "LATIN CAPITAL LETTER C WITH CARON",
+      "glyph": "Ccaron",
+      "positions": "14578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0043",
+        "U+030C"
+      ]
+    },
+    "U+010D": {
+      "codepoint": "U+010D",
+      "character": "č",
+      "name": "LATIN SMALL LETTER C WITH CARON",
+      "glyph": "ccaron",
+      "positions": "1578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0063",
+        "U+030C"
+      ]
+    },
+    "U+010E": {
+      "codepoint": "U+010E",
+      "character": "Ď",
+      "name": "LATIN CAPITAL LETTER D WITH CARON",
+      "glyph": "Dcaron",
+      "positions": "04578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0044",
+        "U+030C"
+      ]
+    },
+    "U+010F": {
+      "codepoint": "U+010F",
+      "character": "ď",
+      "name": "LATIN SMALL LETTER D WITH CARON",
+      "glyph": "dcaron",
+      "positions": "0578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0064",
+        "U+030C"
+      ]
+    },
+    "U+0110": {
+      "codepoint": "U+0110",
+      "character": "Đ",
+      "name": "LATIN CAPITAL LETTER D WITH STROKE",
+      "glyph": "Dcroat",
+      "positions": "01458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0111": {
+      "codepoint": "U+0111",
+      "character": "đ",
+      "name": "LATIN SMALL LETTER D WITH STROKE",
+      "glyph": "dcroat",
+      "positions": "0158",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0112": {
+      "codepoint": "U+0112",
+      "character": "Ē",
+      "name": "LATIN CAPITAL LETTER E WITH MACRON",
+      "glyph": "Emacron",
+      "positions": "01248",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0304"
+      ]
+    },
+    "U+0113": {
+      "codepoint": "U+0113",
+      "character": "ē",
+      "name": "LATIN SMALL LETTER E WITH MACRON",
+      "glyph": "emacron",
+      "positions": "0128",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0304"
+      ]
+    },
+    "U+0114": {
+      "codepoint": "U+0114",
+      "character": "Ĕ",
+      "name": "LATIN CAPITAL LETTER E WITH BREVE",
+      "glyph": "Ebreve",
+      "positions": "012478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0045",
+        "U+0306"
+      ]
+    },
+    "U+0115": {
+      "codepoint": "U+0115",
+      "character": "ĕ",
+      "name": "LATIN SMALL LETTER E WITH BREVE",
+      "glyph": "ebreve",
+      "positions": "01278",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0065",
+        "U+0306"
+      ]
+    },
+    "U+0116": {
+      "codepoint": "U+0116",
+      "character": "Ė",
+      "name": "LATIN CAPITAL LETTER E WITH DOT ABOVE",
+      "glyph": "Edotaccent",
+      "positions": "1248",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0307"
+      ]
+    },
+    "U+0117": {
+      "codepoint": "U+0117",
+      "character": "ė",
+      "name": "LATIN SMALL LETTER E WITH DOT ABOVE",
+      "glyph": "edotaccent",
+      "positions": "128",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0307"
+      ]
+    },
+    "U+0118": {
+      "codepoint": "U+0118",
+      "character": "Ę",
+      "name": "LATIN CAPITAL LETTER E WITH OGONEK",
+      "glyph": "Eogonek",
+      "positions": "12478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+0328"
+      ]
+    },
+    "U+0119": {
+      "codepoint": "U+0119",
+      "character": "ę",
+      "name": "LATIN SMALL LETTER E WITH OGONEK",
+      "glyph": "eogonek",
+      "positions": "1278",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+0328"
+      ]
+    },
+    "U+011A": {
+      "codepoint": "U+011A",
+      "character": "Ě",
+      "name": "LATIN CAPITAL LETTER E WITH CARON",
+      "glyph": "Ecaron",
+      "positions": "23458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0045",
+        "U+030C"
+      ]
+    },
+    "U+011B": {
+      "codepoint": "U+011B",
+      "character": "ě",
+      "name": "LATIN SMALL LETTER E WITH CARON",
+      "glyph": "ecaron",
+      "positions": "2358",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0065",
+        "U+030C"
+      ]
+    },
+    "U+011E": {
+      "codepoint": "U+011E",
+      "character": "Ğ",
+      "name": "LATIN CAPITAL LETTER G WITH BREVE",
+      "glyph": "Gbreve",
+      "positions": "123458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0047",
+        "U+0306"
+      ]
+    },
+    "U+011F": {
+      "codepoint": "U+011F",
+      "character": "ğ",
+      "name": "LATIN SMALL LETTER G WITH BREVE",
+      "glyph": "gbreve",
+      "positions": "13458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0067",
+        "U+0306"
+      ]
+    },
+    "U+0120": {
+      "codepoint": "U+0120",
+      "character": "Ġ",
+      "name": "LATIN CAPITAL LETTER G WITH DOT ABOVE",
+      "glyph": "Gdotaccent",
+      "positions": "01247",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0047",
+        "U+0307"
+      ]
+    },
+    "U+0121": {
+      "codepoint": "U+0121",
+      "character": "ġ",
+      "name": "LATIN SMALL LETTER G WITH DOT ABOVE",
+      "glyph": "gdotaccent",
+      "positions": "0147",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0067",
+        "U+0307"
+      ]
+    },
+    "U+0122": {
+      "codepoint": "U+0122",
+      "character": "Ģ",
+      "name": "LATIN CAPITAL LETTER G WITH CEDILLA",
+      "glyph": "uni0122",
+      "positions": "123478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0047",
+        "U+0327"
+      ]
+    },
+    "U+0123": {
+      "codepoint": "U+0123",
+      "character": "ģ",
+      "name": "LATIN SMALL LETTER G WITH CEDILLA",
+      "glyph": "uni0123",
+      "positions": "13478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0067",
+        "U+0327"
+      ]
+    },
+    "U+0126": {
+      "codepoint": "U+0126",
+      "character": "Ħ",
+      "name": "LATIN CAPITAL LETTER H WITH STROKE",
+      "glyph": "Hbar",
+      "positions": "12457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0127": {
+      "codepoint": "U+0127",
+      "character": "ħ",
+      "name": "LATIN SMALL LETTER H WITH STROKE",
+      "glyph": "hbar",
+      "positions": "1247",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0128": {
+      "codepoint": "U+0128",
+      "character": "Ĩ",
+      "name": "LATIN CAPITAL LETTER I WITH TILDE",
+      "glyph": "Itilde",
+      "positions": "012467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0049",
+        "U+0303"
+      ]
+    },
+    "U+0129": {
+      "codepoint": "U+0129",
+      "character": "ĩ",
+      "name": "LATIN SMALL LETTER I WITH TILDE",
+      "glyph": "itilde",
+      "positions": "01267",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0069",
+        "U+0303"
+      ]
+    },
+    "U+012A": {
+      "codepoint": "U+012A",
+      "character": "Ī",
+      "name": "LATIN CAPITAL LETTER I WITH MACRON",
+      "glyph": "Imacron",
+      "positions": "01467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0304"
+      ]
+    },
+    "U+012B": {
+      "codepoint": "U+012B",
+      "character": "ī",
+      "name": "LATIN SMALL LETTER I WITH MACRON",
+      "glyph": "imacron",
+      "positions": "0167",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0304"
+      ]
+    },
+    "U+012C": {
+      "codepoint": "U+012C",
+      "character": "Ĭ",
+      "name": "LATIN CAPITAL LETTER I WITH BREVE",
+      "glyph": "Ibreve",
+      "positions": "134568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0049",
+        "U+0306"
+      ]
+    },
+    "U+012D": {
+      "codepoint": "U+012D",
+      "character": "ĭ",
+      "name": "LATIN SMALL LETTER I WITH BREVE",
+      "glyph": "ibreve",
+      "positions": "13568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0069",
+        "U+0306"
+      ]
+    },
+    "U+012E": {
+      "codepoint": "U+012E",
+      "character": "Į",
+      "name": "LATIN CAPITAL LETTER I WITH OGONEK",
+      "glyph": "Iogonek",
+      "positions": "1468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0328"
+      ]
+    },
+    "U+012F": {
+      "codepoint": "U+012F",
+      "character": "į",
+      "name": "LATIN SMALL LETTER I WITH OGONEK",
+      "glyph": "iogonek",
+      "positions": "168",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0069",
+        "U+0328"
+      ]
+    },
+    "U+0130": {
+      "codepoint": "U+0130",
+      "character": "İ",
+      "name": "LATIN CAPITAL LETTER I WITH DOT ABOVE",
+      "glyph": "Idotaccent",
+      "positions": "0146",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0049",
+        "U+0307"
+      ]
+    },
+    "U+0131": {
+      "codepoint": "U+0131",
+      "character": "ı",
+      "name": "LATIN SMALL LETTER DOTLESS I",
+      "glyph": "dotlessi",
+      "positions": "016",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0132": {
+      "codepoint": "U+0132",
+      "character": "Ĳ",
+      "name": "LATIN CAPITAL LIGATURE IJ",
+      "glyph": "IJ",
+      "positions": "124568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0133": {
+      "codepoint": "U+0133",
+      "character": "ĳ",
+      "name": "LATIN SMALL LIGATURE IJ",
+      "glyph": "ij",
+      "positions": "12568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0136": {
+      "codepoint": "U+0136",
+      "character": "Ķ",
+      "name": "LATIN CAPITAL LETTER K WITH CEDILLA",
+      "glyph": "uni0136",
+      "positions": "01348",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004B",
+        "U+0327"
+      ]
+    },
+    "U+0137": {
+      "codepoint": "U+0137",
+      "character": "ķ",
+      "name": "LATIN SMALL LETTER K WITH CEDILLA",
+      "glyph": "uni0137",
+      "positions": "0348",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006B",
+        "U+0327"
+      ]
+    },
+    "U+0139": {
+      "codepoint": "U+0139",
+      "character": "Ĺ",
+      "name": "LATIN CAPITAL LETTER L WITH ACUTE",
+      "glyph": "Lacute",
+      "positions": "2345",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004C",
+        "U+0301"
+      ]
+    },
+    "U+013A": {
+      "codepoint": "U+013A",
+      "character": "ĺ",
+      "name": "LATIN SMALL LETTER L WITH ACUTE",
+      "glyph": "lacute",
+      "positions": "235",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006C",
+        "U+0301"
+      ]
+    },
+    "U+013B": {
+      "codepoint": "U+013B",
+      "character": "Ļ",
+      "name": "LATIN CAPITAL LETTER L WITH CEDILLA",
+      "glyph": "uni013B",
+      "positions": "12347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004C",
+        "U+0327"
+      ]
+    },
+    "U+013C": {
+      "codepoint": "U+013C",
+      "character": "ļ",
+      "name": "LATIN SMALL LETTER L WITH CEDILLA",
+      "glyph": "uni013C",
+      "positions": "1237",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006C",
+        "U+0327"
+      ]
+    },
+    "U+013D": {
+      "codepoint": "U+013D",
+      "character": "Ľ",
+      "name": "LATIN CAPITAL LETTER L WITH CARON",
+      "glyph": "Lcaron",
+      "positions": "2347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004C",
+        "U+030C"
+      ]
+    },
+    "U+013E": {
+      "codepoint": "U+013E",
+      "character": "ľ",
+      "name": "LATIN SMALL LETTER L WITH CARON",
+      "glyph": "lcaron",
+      "positions": "237",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006C",
+        "U+030C"
+      ]
+    },
+    "U+013F": {
+      "codepoint": "U+013F",
+      "character": "Ŀ",
+      "name": "LATIN CAPITAL LETTER L WITH MIDDLE DOT",
+      "glyph": "Ldot",
+      "positions": "234578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0140": {
+      "codepoint": "U+0140",
+      "character": "ŀ",
+      "name": "LATIN SMALL LETTER L WITH MIDDLE DOT",
+      "glyph": "ldot",
+      "positions": "23578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0141": {
+      "codepoint": "U+0141",
+      "character": "Ł",
+      "name": "LATIN CAPITAL LETTER L WITH STROKE",
+      "glyph": "Lslash",
+      "positions": "2348",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0142": {
+      "codepoint": "U+0142",
+      "character": "ł",
+      "name": "LATIN SMALL LETTER L WITH STROKE",
+      "glyph": "lslash",
+      "positions": "238",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0143": {
+      "codepoint": "U+0143",
+      "character": "Ń",
+      "name": "LATIN CAPITAL LETTER N WITH ACUTE",
+      "glyph": "Nacute",
+      "positions": "024567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004E",
+        "U+0301"
+      ]
+    },
+    "U+0144": {
+      "codepoint": "U+0144",
+      "character": "ń",
+      "name": "LATIN SMALL LETTER N WITH ACUTE",
+      "glyph": "nacute",
+      "positions": "02567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006E",
+        "U+0301"
+      ]
+    },
+    "U+0145": {
+      "codepoint": "U+0145",
+      "character": "Ņ",
+      "name": "LATIN CAPITAL LETTER N WITH CEDILLA",
+      "glyph": "uni0145",
+      "positions": "0347",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004E",
+        "U+0327"
+      ]
+    },
+    "U+0146": {
+      "codepoint": "U+0146",
+      "character": "ņ",
+      "name": "LATIN SMALL LETTER N WITH CEDILLA",
+      "glyph": "uni0146",
+      "positions": "037",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006E",
+        "U+0327"
+      ]
+    },
+    "U+0147": {
+      "codepoint": "U+0147",
+      "character": "Ň",
+      "name": "LATIN CAPITAL LETTER N WITH CARON",
+      "glyph": "Ncaron",
+      "positions": "01457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004E",
+        "U+030C"
+      ]
+    },
+    "U+0148": {
+      "codepoint": "U+0148",
+      "character": "ň",
+      "name": "LATIN SMALL LETTER N WITH CARON",
+      "glyph": "ncaron",
+      "positions": "0157",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006E",
+        "U+030C"
+      ]
+    },
+    "U+014A": {
+      "codepoint": "U+014A",
+      "character": "Ŋ",
+      "name": "LATIN CAPITAL LETTER ENG",
+      "glyph": "Eng",
+      "positions": "013478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+014B": {
+      "codepoint": "U+014B",
+      "character": "ŋ",
+      "name": "LATIN SMALL LETTER ENG",
+      "glyph": "eng",
+      "positions": "01378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+014C": {
+      "codepoint": "U+014C",
+      "character": "Ō",
+      "name": "LATIN CAPITAL LETTER O WITH MACRON",
+      "glyph": "Omacron",
+      "positions": "13678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+004F",
+        "U+0304"
+      ]
+    },
+    "U+014D": {
+      "codepoint": "U+014D",
+      "character": "ō",
+      "name": "LATIN SMALL LETTER O WITH MACRON",
+      "glyph": "omacron",
+      "positions": "1378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+006F",
+        "U+0304"
+      ]
+    },
+    "U+014E": {
+      "codepoint": "U+014E",
+      "character": "Ŏ",
+      "name": "LATIN CAPITAL LETTER O WITH BREVE",
+      "glyph": "Obreve",
+      "positions": "45678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+004F",
+        "U+0306"
+      ]
+    },
+    "U+014F": {
+      "codepoint": "U+014F",
+      "character": "ŏ",
+      "name": "LATIN SMALL LETTER O WITH BREVE",
+      "glyph": "obreve",
+      "positions": "4578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+006F",
+        "U+0306"
+      ]
+    },
+    "U+0150": {
+      "codepoint": "U+0150",
+      "character": "Ő",
+      "name": "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE",
+      "glyph": "Ohungarumlaut",
+      "positions": "2678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+004F",
+        "U+030B"
+      ]
+    },
+    "U+0151": {
+      "codepoint": "U+0151",
+      "character": "ő",
+      "name": "LATIN SMALL LETTER O WITH DOUBLE ACUTE",
+      "glyph": "ohungarumlaut",
+      "positions": "278",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+006F",
+        "U+030B"
+      ]
+    },
+    "U+0152": {
+      "codepoint": "U+0152",
+      "character": "Œ",
+      "name": "LATIN CAPITAL LIGATURE OE",
+      "glyph": "OE",
+      "positions": "04678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0153": {
+      "codepoint": "U+0153",
+      "character": "œ",
+      "name": "LATIN SMALL LIGATURE OE",
+      "glyph": "oe",
+      "positions": "0478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0154": {
+      "codepoint": "U+0154",
+      "character": "Ŕ",
+      "name": "LATIN CAPITAL LETTER R WITH ACUTE",
+      "glyph": "Racute",
+      "positions": "02356",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0052",
+        "U+0301"
+      ]
+    },
+    "U+0155": {
+      "codepoint": "U+0155",
+      "character": "ŕ",
+      "name": "LATIN SMALL LETTER R WITH ACUTE",
+      "glyph": "racute",
+      "positions": "2356",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0072",
+        "U+0301"
+      ]
+    },
+    "U+0156": {
+      "codepoint": "U+0156",
+      "character": "Ŗ",
+      "name": "LATIN CAPITAL LETTER R WITH CEDILLA",
+      "glyph": "uni0156",
+      "positions": "023467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0052",
+        "U+0327"
+      ]
+    },
+    "U+0157": {
+      "codepoint": "U+0157",
+      "character": "ŗ",
+      "name": "LATIN SMALL LETTER R WITH CEDILLA",
+      "glyph": "uni0157",
+      "positions": "23467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0072",
+        "U+0327"
+      ]
+    },
+    "U+0158": {
+      "codepoint": "U+0158",
+      "character": "Ř",
+      "name": "LATIN CAPITAL LETTER R WITH CARON",
+      "glyph": "Rcaron",
+      "positions": "0236",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0052",
+        "U+030C"
+      ]
+    },
+    "U+0159": {
+      "codepoint": "U+0159",
+      "character": "ř",
+      "name": "LATIN SMALL LETTER R WITH CARON",
+      "glyph": "rcaron",
+      "positions": "236",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0072",
+        "U+030C"
+      ]
+    },
+    "U+015A": {
+      "codepoint": "U+015A",
+      "character": "Ś",
+      "name": "LATIN CAPITAL LETTER S WITH ACUTE",
+      "glyph": "Sacute",
+      "positions": "23567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0053",
+        "U+0301"
+      ]
+    },
+    "U+015B": {
+      "codepoint": "U+015B",
+      "character": "ś",
+      "name": "LATIN SMALL LETTER S WITH ACUTE",
+      "glyph": "sacute",
+      "positions": "2567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0073",
+        "U+0301"
+      ]
+    },
+    "U+015C": {
+      "codepoint": "U+015C",
+      "character": "Ŝ",
+      "name": "LATIN CAPITAL LETTER S WITH CIRCUMFLEX",
+      "glyph": "Scircumflex",
+      "positions": "013678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0053",
+        "U+0302"
+      ]
+    },
+    "U+015D": {
+      "codepoint": "U+015D",
+      "character": "ŝ",
+      "name": "LATIN SMALL LETTER S WITH CIRCUMFLEX",
+      "glyph": "scircumflex",
+      "positions": "01678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0073",
+        "U+0302"
+      ]
+    },
+    "U+015E": {
+      "codepoint": "U+015E",
+      "character": "Ş",
+      "name": "LATIN CAPITAL LETTER S WITH CEDILLA",
+      "glyph": "Scedilla",
+      "positions": "2367",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0053",
+        "U+0327"
+      ]
+    },
+    "U+015F": {
+      "codepoint": "U+015F",
+      "character": "ş",
+      "name": "LATIN SMALL LETTER S WITH CEDILLA",
+      "glyph": "scedilla",
+      "positions": "267",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0073",
+        "U+0327"
+      ]
+    },
+    "U+0160": {
+      "codepoint": "U+0160",
+      "character": "Š",
+      "name": "LATIN CAPITAL LETTER S WITH CARON",
+      "glyph": "Scaron",
+      "positions": "03567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0053",
+        "U+030C"
+      ]
+    },
+    "U+0161": {
+      "codepoint": "U+0161",
+      "character": "š",
+      "name": "LATIN SMALL LETTER S WITH CARON",
+      "glyph": "scaron",
+      "positions": "0567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0073",
+        "U+030C"
+      ]
+    },
+    "U+0162": {
+      "codepoint": "U+0162",
+      "character": "Ţ",
+      "name": "LATIN CAPITAL LETTER T WITH CEDILLA",
+      "glyph": "uni0162",
+      "positions": "013467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0054",
+        "U+0327"
+      ]
+    },
+    "U+0163": {
+      "codepoint": "U+0163",
+      "character": "ţ",
+      "name": "LATIN SMALL LETTER T WITH CEDILLA",
+      "glyph": "uni0163",
+      "positions": "01367",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0074",
+        "U+0327"
+      ]
+    },
+    "U+0164": {
+      "codepoint": "U+0164",
+      "character": "Ť",
+      "name": "LATIN CAPITAL LETTER T WITH CARON",
+      "glyph": "Tcaron",
+      "positions": "0246",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0054",
+        "U+030C"
+      ]
+    },
+    "U+0165": {
+      "codepoint": "U+0165",
+      "character": "ť",
+      "name": "LATIN SMALL LETTER T WITH CARON",
+      "glyph": "tcaron",
+      "positions": "026",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0074",
+        "U+030C"
+      ]
+    },
+    "U+0166": {
+      "codepoint": "U+0166",
+      "character": "Ŧ",
+      "name": "LATIN CAPITAL LETTER T WITH STROKE",
+      "glyph": "Tbar",
+      "positions": "023468",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0167": {
+      "codepoint": "U+0167",
+      "character": "ŧ",
+      "name": "LATIN SMALL LETTER T WITH STROKE",
+      "glyph": "tbar",
+      "positions": "02368",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+0168": {
+      "codepoint": "U+0168",
+      "character": "Ũ",
+      "name": "LATIN CAPITAL LETTER U WITH TILDE",
+      "glyph": "Utilde",
+      "positions": "234568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0055",
+        "U+0303"
+      ]
+    },
+    "U+0169": {
+      "codepoint": "U+0169",
+      "character": "ũ",
+      "name": "LATIN SMALL LETTER U WITH TILDE",
+      "glyph": "utilde",
+      "positions": "23568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0075",
+        "U+0303"
+      ]
+    },
+    "U+016A": {
+      "codepoint": "U+016A",
+      "character": "Ū",
+      "name": "LATIN CAPITAL LETTER U WITH MACRON",
+      "glyph": "Umacron",
+      "positions": "14567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0304"
+      ]
+    },
+    "U+016B": {
+      "codepoint": "U+016B",
+      "character": "ū",
+      "name": "LATIN SMALL LETTER U WITH MACRON",
+      "glyph": "umacron",
+      "positions": "1567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0304"
+      ]
+    },
+    "U+016C": {
+      "codepoint": "U+016C",
+      "character": "Ŭ",
+      "name": "LATIN CAPITAL LETTER U WITH BREVE",
+      "glyph": "Ubreve",
+      "positions": "045678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0055",
+        "U+0306"
+      ]
+    },
+    "U+016D": {
+      "codepoint": "U+016D",
+      "character": "ŭ",
+      "name": "LATIN SMALL LETTER U WITH BREVE",
+      "glyph": "ubreve",
+      "positions": "05678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0075",
+        "U+0306"
+      ]
+    },
+    "U+016E": {
+      "codepoint": "U+016E",
+      "character": "Ů",
+      "name": "LATIN CAPITAL LETTER U WITH RING ABOVE",
+      "glyph": "Uring",
+      "positions": "0456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+030A"
+      ]
+    },
+    "U+016F": {
+      "codepoint": "U+016F",
+      "character": "ů",
+      "name": "LATIN SMALL LETTER U WITH RING ABOVE",
+      "glyph": "uring",
+      "positions": "056",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+030A"
+      ]
+    },
+    "U+0170": {
+      "codepoint": "U+0170",
+      "character": "Ű",
+      "name": "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE",
+      "glyph": "Uhungarumlaut",
+      "positions": "1456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+030B"
+      ]
+    },
+    "U+0171": {
+      "codepoint": "U+0171",
+      "character": "ű",
+      "name": "LATIN SMALL LETTER U WITH DOUBLE ACUTE",
+      "glyph": "uhungarumlaut",
+      "positions": "156",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+030B"
+      ]
+    },
+    "U+0172": {
+      "codepoint": "U+0172",
+      "character": "Ų",
+      "name": "LATIN CAPITAL LETTER U WITH OGONEK",
+      "glyph": "Uogonek",
+      "positions": "4567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0055",
+        "U+0328"
+      ]
+    },
+    "U+0173": {
+      "codepoint": "U+0173",
+      "character": "ų",
+      "name": "LATIN SMALL LETTER U WITH OGONEK",
+      "glyph": "uogonek",
+      "positions": "567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0075",
+        "U+0328"
+      ]
+    },
+    "U+0174": {
+      "codepoint": "U+0174",
+      "character": "Ŵ",
+      "name": "LATIN CAPITAL LETTER W WITH CIRCUMFLEX",
+      "glyph": "Wcircumflex",
+      "positions": "12345",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0057",
+        "U+0302"
+      ]
+    },
+    "U+0175": {
+      "codepoint": "U+0175",
+      "character": "ŵ",
+      "name": "LATIN SMALL LETTER W WITH CIRCUMFLEX",
+      "glyph": "wcircumflex",
+      "positions": "1234",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0077",
+        "U+0302"
+      ]
+    },
+    "U+0176": {
+      "codepoint": "U+0176",
+      "character": "Ŷ",
+      "name": "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX",
+      "glyph": "Ycircumflex",
+      "positions": "12358",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0059",
+        "U+0302"
+      ]
+    },
+    "U+0177": {
+      "codepoint": "U+0177",
+      "character": "ŷ",
+      "name": "LATIN SMALL LETTER Y WITH CIRCUMFLEX",
+      "glyph": "ycircumflex",
+      "positions": "1235",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0079",
+        "U+0302"
+      ]
+    },
+    "U+0178": {
+      "codepoint": "U+0178",
+      "character": "Ÿ",
+      "name": "LATIN CAPITAL LETTER Y WITH DIAERESIS",
+      "glyph": "Ydieresis",
+      "positions": "02578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0059",
+        "U+0308"
+      ]
+    },
+    "U+0179": {
+      "codepoint": "U+0179",
+      "character": "Ź",
+      "name": "LATIN CAPITAL LETTER Z WITH ACUTE",
+      "glyph": "Zacute",
+      "positions": "0125",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+005A",
+        "U+0301"
+      ]
+    },
+    "U+017A": {
+      "codepoint": "U+017A",
+      "character": "ź",
+      "name": "LATIN SMALL LETTER Z WITH ACUTE",
+      "glyph": "zacute",
+      "positions": "015",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+007A",
+        "U+0301"
+      ]
+    },
+    "U+017B": {
+      "codepoint": "U+017B",
+      "character": "Ż",
+      "name": "LATIN CAPITAL LETTER Z WITH DOT ABOVE",
+      "glyph": "Zdotaccent",
+      "positions": "01238",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+005A",
+        "U+0307"
+      ]
+    },
+    "U+017C": {
+      "codepoint": "U+017C",
+      "character": "ż",
+      "name": "LATIN SMALL LETTER Z WITH DOT ABOVE",
+      "glyph": "zdotaccent",
+      "positions": "0138",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+007A",
+        "U+0307"
+      ]
+    },
+    "U+017D": {
+      "codepoint": "U+017D",
+      "character": "Ž",
+      "name": "LATIN CAPITAL LETTER Z WITH CARON",
+      "glyph": "Zcaron",
+      "positions": "01237",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+005A",
+        "U+030C"
+      ]
+    },
+    "U+017E": {
+      "codepoint": "U+017E",
+      "character": "ž",
+      "name": "LATIN SMALL LETTER Z WITH CARON",
+      "glyph": "zcaron",
+      "positions": "0137",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+007A",
+        "U+030C"
+      ]
+    },
+    "U+017F": {
+      "codepoint": "U+017F",
+      "character": "ſ",
+      "name": "LATIN SMALL LETTER LONG S",
+      "glyph": "longs",
+      "positions": "067",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+01B7": {
+      "codepoint": "U+01B7",
+      "character": "Ʒ",
+      "name": "LATIN CAPITAL LETTER EZH",
+      "glyph": "uni01B7",
+      "positions": "0238",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+01CD": {
+      "codepoint": "U+01CD",
+      "character": "Ǎ",
+      "name": "LATIN CAPITAL LETTER A WITH CARON",
+      "glyph": "uni01CD",
+      "positions": "245678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0041",
+        "U+030C"
+      ]
+    },
+    "U+01CE": {
+      "codepoint": "U+01CE",
+      "character": "ǎ",
+      "name": "LATIN SMALL LETTER A WITH CARON",
+      "glyph": "uni01CE",
+      "positions": "25678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0061",
+        "U+030C"
+      ]
+    },
+    "U+01D3": {
+      "codepoint": "U+01D3",
+      "character": "Ǔ",
+      "name": "LATIN CAPITAL LETTER U WITH CARON",
+      "glyph": "uni01D3",
+      "positions": "134567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0055",
+        "U+030C"
+      ]
+    },
+    "U+01D4": {
+      "codepoint": "U+01D4",
+      "character": "ǔ",
+      "name": "LATIN SMALL LETTER U WITH CARON",
+      "glyph": "uni01D4",
+      "positions": "13567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0075",
+        "U+030C"
+      ]
+    },
+    "U+01E4": {
+      "codepoint": "U+01E4",
+      "character": "Ǥ",
+      "name": "LATIN CAPITAL LETTER G WITH STROKE",
+      "glyph": "uni01E4",
+      "positions": "0124578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+01E5": {
+      "codepoint": "U+01E5",
+      "character": "ǥ",
+      "name": "LATIN SMALL LETTER G WITH STROKE",
+      "glyph": "uni01E5",
+      "positions": "014578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+01E6": {
+      "codepoint": "U+01E6",
+      "character": "Ǧ",
+      "name": "LATIN CAPITAL LETTER G WITH CARON",
+      "glyph": "Gcaron",
+      "positions": "1234578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0047",
+        "U+030C"
+      ]
+    },
+    "U+01E7": {
+      "codepoint": "U+01E7",
+      "character": "ǧ",
+      "name": "LATIN SMALL LETTER G WITH CARON",
+      "glyph": "gcaron",
+      "positions": "134578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0067",
+        "U+030C"
+      ]
+    },
+    "U+01E8": {
+      "codepoint": "U+01E8",
+      "character": "Ǩ",
+      "name": "LATIN CAPITAL LETTER K WITH CARON",
+      "glyph": "uni01E8",
+      "positions": "013457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+004B",
+        "U+030C"
+      ]
+    },
+    "U+01E9": {
+      "codepoint": "U+01E9",
+      "character": "ǩ",
+      "name": "LATIN SMALL LETTER K WITH CARON",
+      "glyph": "uni01E9",
+      "positions": "03457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+006B",
+        "U+030C"
+      ]
+    },
+    "U+01EE": {
+      "codepoint": "U+01EE",
+      "character": "Ǯ",
+      "name": "LATIN CAPITAL LETTER EZH WITH CARON",
+      "glyph": "uni01EE",
+      "positions": "02358",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+01B7",
+        "U+030C"
+      ]
+    },
+    "U+01EF": {
+      "codepoint": "U+01EF",
+      "character": "ǯ",
+      "name": "LATIN SMALL LETTER EZH WITH CARON",
+      "glyph": "uni01EF",
+      "positions": "0358",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0292",
+        "U+030C"
+      ]
+    },
+    "U+01FE": {
+      "codepoint": "U+01FE",
+      "character": "Ǿ",
+      "name": "LATIN CAPITAL LETTER O WITH STROKE AND ACUTE",
+      "glyph": "Oslashacute",
+      "positions": "345678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+00D8",
+        "U+0301"
+      ]
+    },
+    "U+01FF": {
+      "codepoint": "U+01FF",
+      "character": "ǿ",
+      "name": "LATIN SMALL LETTER O WITH STROKE AND ACUTE",
+      "glyph": "oslashacute",
+      "positions": "34578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+00F8",
+        "U+0301"
+      ]
+    },
+    "U+0218": {
+      "codepoint": "U+0218",
+      "character": "Ș",
+      "name": "LATIN CAPITAL LETTER S WITH COMMA BELOW",
+      "glyph": "uni0218",
+      "positions": "1367",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0053",
+        "U+0326"
+      ]
+    },
+    "U+0219": {
+      "codepoint": "U+0219",
+      "character": "ș",
+      "name": "LATIN SMALL LETTER S WITH COMMA BELOW",
+      "glyph": "uni0219",
+      "positions": "167",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0073",
+        "U+0326"
+      ]
+    },
+    "U+021A": {
+      "codepoint": "U+021A",
+      "character": "Ț",
+      "name": "LATIN CAPITAL LETTER T WITH COMMA BELOW",
+      "glyph": "uni021A",
+      "positions": "02467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0054",
+        "U+0326"
+      ]
+    },
+    "U+021B": {
+      "codepoint": "U+021B",
+      "character": "ț",
+      "name": "LATIN SMALL LETTER T WITH COMMA BELOW",
+      "glyph": "uni021B",
+      "positions": "0267",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0074",
+        "U+0326"
+      ]
+    },
+    "U+021E": {
+      "codepoint": "U+021E",
+      "character": "Ȟ",
+      "name": "LATIN CAPITAL LETTER H WITH CARON",
+      "glyph": "uni021E",
+      "positions": "123578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0048",
+        "U+030C"
+      ]
+    },
+    "U+021F": {
+      "codepoint": "U+021F",
+      "character": "ȟ",
+      "name": "LATIN SMALL LETTER H WITH CARON",
+      "glyph": "uni021F",
+      "positions": "12378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0068",
+        "U+030C"
+      ]
+    },
+    "U+0237": {
+      "codepoint": "U+0237",
+      "character": "ȷ",
+      "name": "LATIN SMALL LETTER DOTLESS J",
+      "glyph": "uni0237",
+      "positions": "0467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0292": {
+      "codepoint": "U+0292",
+      "character": "ʒ",
+      "name": "LATIN SMALL LETTER EZH",
+      "glyph": "uni0292",
+      "positions": "038",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+02BB": {
+      "codepoint": "U+02BB",
+      "character": "ʻ",
+      "name": "MODIFIER LETTER TURNED COMMA",
+      "glyph": "uni02BB",
+      "positions": "023",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+02C6": {
+      "codepoint": "U+02C6",
+      "character": "ˆ",
+      "name": "MODIFIER LETTER CIRCUMFLEX ACCENT",
+      "glyph": "circumflex",
+      "positions": "135",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02C7": {
+      "codepoint": "U+02C7",
+      "character": "ˇ",
+      "name": "CARON",
+      "glyph": "caron",
+      "positions": "357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02D8": {
+      "codepoint": "U+02D8",
+      "character": "˘",
+      "name": "BREVE",
+      "glyph": "breve",
+      "positions": "035",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02D9": {
+      "codepoint": "U+02D9",
+      "character": "˙",
+      "name": "DOT ABOVE",
+      "glyph": "dotaccent",
+      "positions": "0124",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02DA": {
+      "codepoint": "U+02DA",
+      "character": "˚",
+      "name": "RING ABOVE",
+      "glyph": "ring",
+      "positions": "0235",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02DB": {
+      "codepoint": "U+02DB",
+      "character": "˛",
+      "name": "OGONEK",
+      "glyph": "ogonek",
+      "positions": "3578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02DC": {
+      "codepoint": "U+02DC",
+      "character": "˜",
+      "name": "SMALL TILDE",
+      "glyph": "tilde",
+      "positions": "0237",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+02DD": {
+      "codepoint": "U+02DD",
+      "character": "˝",
+      "name": "DOUBLE ACUTE ACCENT",
+      "glyph": "hungarumlaut",
+      "positions": "1256",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+0300": {
+      "codepoint": "U+0300",
+      "character": "̀",
+      "name": "COMBINING GRAVE ACCENT",
+      "glyph": "gravecomb",
+      "positions": "0234",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0301": {
+      "codepoint": "U+0301",
+      "character": "́",
+      "name": "COMBINING ACUTE ACCENT",
+      "glyph": "acutecomb",
+      "positions": "01256",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0302": {
+      "codepoint": "U+0302",
+      "character": "̂",
+      "name": "COMBINING CIRCUMFLEX ACCENT",
+      "glyph": "circumflexcomb",
+      "positions": "1356",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0303": {
+      "codepoint": "U+0303",
+      "character": "̃",
+      "name": "COMBINING TILDE",
+      "glyph": "tildecomb",
+      "positions": "02345",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0304": {
+      "codepoint": "U+0304",
+      "character": "̄",
+      "name": "COMBINING MACRON",
+      "glyph": "macroncomb",
+      "positions": "0126",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0306": {
+      "codepoint": "U+0306",
+      "character": "̆",
+      "name": "COMBINING BREVE",
+      "glyph": "brevecomb",
+      "positions": "01345",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0307": {
+      "codepoint": "U+0307",
+      "character": "̇",
+      "name": "COMBINING DOT ABOVE",
+      "glyph": "dotaccentcomb",
+      "positions": "0156",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0308": {
+      "codepoint": "U+0308",
+      "character": "̈",
+      "name": "COMBINING DIAERESIS",
+      "glyph": "dieresiscomb",
+      "positions": "01234",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+030A": {
+      "codepoint": "U+030A",
+      "character": "̊",
+      "name": "COMBINING RING ABOVE",
+      "glyph": "ringcomb",
+      "positions": "01456",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+030B": {
+      "codepoint": "U+030B",
+      "character": "̋",
+      "name": "COMBINING DOUBLE ACUTE ACCENT",
+      "glyph": "hungarumlautcomb",
+      "positions": "1236",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+030C": {
+      "codepoint": "U+030C",
+      "character": "̌",
+      "name": "COMBINING CARON",
+      "glyph": "caroncomb",
+      "positions": "02357",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0326": {
+      "codepoint": "U+0326",
+      "character": "̦",
+      "name": "COMBINING COMMA BELOW",
+      "glyph": "commaaccentcomb",
+      "positions": "5678",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0327": {
+      "codepoint": "U+0327",
+      "character": "̧",
+      "name": "COMBINING CEDILLA",
+      "glyph": "cedillacomb",
+      "positions": "35678",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+0328": {
+      "codepoint": "U+0328",
+      "character": "̨",
+      "name": "COMBINING OGONEK",
+      "glyph": "ogonekcomb",
+      "positions": "1678",
+      "kind": "mark",
+      "advance": 0,
+      "gf_latin_core": true
+    },
+    "U+1E80": {
+      "codepoint": "U+1E80",
+      "character": "Ẁ",
+      "name": "LATIN CAPITAL LETTER W WITH GRAVE",
+      "glyph": "Wgrave",
+      "positions": "23456",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0057",
+        "U+0300"
+      ]
+    },
+    "U+1E81": {
+      "codepoint": "U+1E81",
+      "character": "ẁ",
+      "name": "LATIN SMALL LETTER W WITH GRAVE",
+      "glyph": "wgrave",
+      "positions": "2346",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0077",
+        "U+0300"
+      ]
+    },
+    "U+1E82": {
+      "codepoint": "U+1E82",
+      "character": "Ẃ",
+      "name": "LATIN CAPITAL LETTER W WITH ACUTE",
+      "glyph": "Wacute",
+      "positions": "24567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0057",
+        "U+0301"
+      ]
+    },
+    "U+1E83": {
+      "codepoint": "U+1E83",
+      "character": "ẃ",
+      "name": "LATIN SMALL LETTER W WITH ACUTE",
+      "glyph": "wacute",
+      "positions": "2467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0077",
+        "U+0301"
+      ]
+    },
+    "U+1E84": {
+      "codepoint": "U+1E84",
+      "character": "Ẅ",
+      "name": "LATIN CAPITAL LETTER W WITH DIAERESIS",
+      "glyph": "Wdieresis",
+      "positions": "024578",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0057",
+        "U+0308"
+      ]
+    },
+    "U+1E85": {
+      "codepoint": "U+1E85",
+      "character": "ẅ",
+      "name": "LATIN SMALL LETTER W WITH DIAERESIS",
+      "glyph": "wdieresis",
+      "positions": "02478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0077",
+        "U+0308"
+      ]
+    },
+    "U+1E9E": {
+      "codepoint": "U+1E9E",
+      "character": "ẞ",
+      "name": "LATIN CAPITAL LETTER SHARP S",
+      "glyph": "uni1E9E",
+      "positions": "13467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+1EBC": {
+      "codepoint": "U+1EBC",
+      "character": "Ẽ",
+      "name": "LATIN CAPITAL LETTER E WITH TILDE",
+      "glyph": "uni1EBC",
+      "positions": "023478",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0045",
+        "U+0303"
+      ]
+    },
+    "U+1EBD": {
+      "codepoint": "U+1EBD",
+      "character": "ẽ",
+      "name": "LATIN SMALL LETTER E WITH TILDE",
+      "glyph": "uni1EBD",
+      "positions": "02378",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false,
+      "decomposition": [
+        "U+0065",
+        "U+0303"
+      ]
+    },
+    "U+1EF2": {
+      "codepoint": "U+1EF2",
+      "character": "Ỳ",
+      "name": "LATIN CAPITAL LETTER Y WITH GRAVE",
+      "glyph": "Ygrave",
+      "positions": "02458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0059",
+        "U+0300"
+      ]
+    },
+    "U+1EF3": {
+      "codepoint": "U+1EF3",
+      "character": "ỳ",
+      "name": "LATIN SMALL LETTER Y WITH GRAVE",
+      "glyph": "ygrave",
+      "positions": "0245",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true,
+      "decomposition": [
+        "U+0079",
+        "U+0300"
+      ]
+    },
+    "U+2013": {
+      "codepoint": "U+2013",
+      "character": "–",
+      "name": "EN DASH",
+      "glyph": "endash",
+      "positions": "13457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2014": {
+      "codepoint": "U+2014",
+      "character": "—",
+      "name": "EM DASH",
+      "glyph": "emdash",
+      "positions": "034568",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2018": {
+      "codepoint": "U+2018",
+      "character": "‘",
+      "name": "LEFT SINGLE QUOTATION MARK",
+      "glyph": "quoteleft",
+      "positions": "0136",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2019": {
+      "codepoint": "U+2019",
+      "character": "’",
+      "name": "RIGHT SINGLE QUOTATION MARK",
+      "glyph": "quoteright",
+      "positions": "1258",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+201A": {
+      "codepoint": "U+201A",
+      "character": "‚",
+      "name": "SINGLE LOW-9 QUOTATION MARK",
+      "glyph": "quotesinglbase",
+      "positions": "0367",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+201C": {
+      "codepoint": "U+201C",
+      "character": "“",
+      "name": "LEFT DOUBLE QUOTATION MARK",
+      "glyph": "quotedblleft",
+      "positions": "01346",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+201D": {
+      "codepoint": "U+201D",
+      "character": "”",
+      "name": "RIGHT DOUBLE QUOTATION MARK",
+      "glyph": "quotedblright",
+      "positions": "12458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+201E": {
+      "codepoint": "U+201E",
+      "character": "„",
+      "name": "DOUBLE LOW-9 QUOTATION MARK",
+      "glyph": "quotedblbase",
+      "positions": "03467",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2022": {
+      "codepoint": "U+2022",
+      "character": "•",
+      "name": "BULLET",
+      "glyph": "bullet",
+      "positions": "123457",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2026": {
+      "codepoint": "U+2026",
+      "character": "…",
+      "name": "HORIZONTAL ELLIPSIS",
+      "glyph": "ellipsis",
+      "positions": "0678",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2028": {
+      "codepoint": "U+2028",
+      "character": "\u2028",
+      "name": "LINE SEPARATOR",
+      "glyph": "uni2028",
+      "positions": "",
+      "kind": "separator",
+      "advance": 0,
+      "gf_latin_core": false
+    },
+    "U+2029": {
+      "codepoint": "U+2029",
+      "character": "\u2029",
+      "name": "PARAGRAPH SEPARATOR",
+      "glyph": "uni2029",
+      "positions": "",
+      "kind": "separator",
+      "advance": 0,
+      "gf_latin_core": false
+    },
+    "U+2039": {
+      "codepoint": "U+2039",
+      "character": "‹",
+      "name": "SINGLE LEFT-POINTING ANGLE QUOTATION MARK",
+      "glyph": "guilsinglleft",
+      "positions": "0357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+203A": {
+      "codepoint": "U+203A",
+      "character": "›",
+      "name": "SINGLE RIGHT-POINTING ANGLE QUOTATION MARK",
+      "glyph": "guilsinglright",
+      "positions": "2357",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+20AC": {
+      "codepoint": "U+20AC",
+      "character": "€",
+      "name": "EURO SIGN",
+      "glyph": "Euro",
+      "positions": "034567",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+20B9": {
+      "codepoint": "U+20B9",
+      "character": "₹",
+      "name": "INDIAN RUPEE SIGN",
+      "glyph": "uni20B9",
+      "positions": "012358",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    },
+    "U+2122": {
+      "codepoint": "U+2122",
+      "character": "™",
+      "name": "TRADE MARK SIGN",
+      "glyph": "trademark",
+      "positions": "01258",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+2212": {
+      "codepoint": "U+2212",
+      "character": "−",
+      "name": "MINUS SIGN",
+      "glyph": "minus",
+      "positions": "03458",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": true
+    },
+    "U+25CC": {
+      "codepoint": "U+25CC",
+      "character": "◌",
+      "name": "DOTTED CIRCLE",
+      "glyph": "uni25CC",
+      "positions": "0268",
+      "kind": "spacing",
+      "advance": 2176,
+      "gf_latin_core": false
+    }
+  }
+}

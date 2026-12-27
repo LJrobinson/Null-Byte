@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version when using Null Byte in research, software or an exhibit."
+type: software
+title: "Null Byte"
+version: "1.121"
+authors:
+  - given-names: LJ
+    family-names: Robinson
+repository-code: "https://github.com/LJrobinson/Null-Byte"
+license: OFL-1.1
+abstract: "Monospaced display typeface built from equal circular pips on an invariant three-by-three grid."
+keywords:
+  - typeface
+  - typography
+  - monospace
+  - TrueType

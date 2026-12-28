@@ -15,7 +15,18 @@ from fontTools.ttLib import TTFont
 from fontTools.ttLib.sfnt import calcChecksum
 from mapping import MAP, NAM, OUT, TTF, SEPARATORS, BLOB, HELPER, FAMILY, VERSION, PROJECT, CARONS, VARIANTS, read_map, nfd, required
 from build_pip_font import load_patterns, ADV, EM, STEP, CAP, RADIUS, glyph
+from targets import CIRCLE, SQUARE, TRIANGLE, PENTAGON, HEXAGON, TARGETS, add_shape_option
 
+RELEASE_TTF='5228e71ad76f02accd715d13ea87e89d5354502f597b527994df08f92e17b4b1'
+SQUARE_TTF='7dd38883d223d38b605b098d51ec3f787f5c822f879cb5d68ad41cd59015c60d'
+# Independent, nearest-unit vertex references in y-up coordinates. Each ring
+# is clockwise and centered on its own bounds, including the two odd rings.
+EXPECTED_POINTS={
+    SQUARE:[(-192,192),(192,192),(192,-192),(-192,-192)],
+    TRIANGLE:[(0,166),(192,-166),(-192,-166)],
+    PENTAGON:[(0,183),(192,43),(119,-183),(-119,-183),(-192,43)],
+    HEXAGON:[(0,192),(166,96),(166,-96),(0,-192),(-166,-96),(-166,96)],
+}
 ASCII_SHA='fa529475fa467195ff6752b7971e3caab75c80aa6f13d89798aab065b892f582'
 ORIGINAL='f2cc593c3fa4f25a9eb0424c339012e4437024d1551444458fa4b59aec9bce6a'
 OFL_SHA='f982c322d5b7513f042f9cd3ecfe6808cff73a966cb30bf9c771065218a9b12b'
@@ -34,35 +45,93 @@ def fingerprint(f,all_chars=False):
         rows.append((i,name,f['hmtx'][name],list(q),list(e),list(a)))
     return digest(json.dumps(rows,separators=(',',':')).encode())
 
-def geometry(f,name):
-    # Read the final contours. Compare every on-curve and control point to
-    # the original generator's center pip, translated onto the expected grid.
-    ref,_,ref_flags=glyph('4').getCoordinates(None)
-    shape=[(x-ADV//2,y-CAP//2) for x,y in ref]
+def geometry(f,name,target=CIRCLE):
+    if target in EXPECTED_POINTS:
+        shape=EXPECTED_POINTS[target]
+        ref_flags=[1]*len(shape)
+    else:
+        ref,_,ref_flags=glyph('4').getCoordinates(None)
+        shape=[(x-ADV//2,y-CAP//2) for x,y in ref]
     width,lsb=f['hmtx'][name]
     g=f['glyf'][name]
     assert lsb==getattr(g,'xMin',0)
     points,ends,flags=g.getCoordinates(f['glyf'])
     start=0
     cells=[]
+    centers=[]
+    bearings=[]
     for end in ends:
         path=points[start:end+1]
+        on_curve=list(flags[start:end+1])
+        start=end+1
+        if target==HEXAGON and len(path)==1:
+            assert on_curve==[1] and centers,name
+            bearings.append(path[0])
+            if len(bearings)==2:
+                # One pair per simple glyph, including translated components.
+                left,ly=min(centers)
+                right,ry=max(centers)
+                assert bearings==[(left-192,ly),(right+192,ry)],name
+                centers.clear()
+                bearings.clear()
+            continue
+        assert not bearings,name
         xs,ys=zip(*path)
-        cx,cy=min(xs)+RADIUS,min(ys)+RADIUS
-        assert [(x-cx,y-cy) for x,y in path]==shape and list(flags[start:end+1])==list(ref_flags)
+        cx,cy=(min(xs)+max(xs))//2,(min(ys)+max(ys))//2
+        assert [(x-cx,y-cy) for x,y in path]==shape and on_curve==list(ref_flags),name
+        centers.append((cx,cy))
         col,dx=divmod(cx-width//2,STEP)
         row,dy=divmod(CAP//2-cy,STEP)
         assert dx==dy==0 and abs(row)<=1 and abs(col)<=1
         cells.append(str(3*(row+1)+col+1))
-        start=end+1
-    assert len(cells)==len(set(cells))==len(ends)
+    if target==HEXAGON:
+        assert not centers and not bearings,name
+        pairs=len(g.components) if g.isComposite() else int(bool(cells))
+        assert len(ends)==len(cells)+2*pairs,name
+    assert len(cells)==len(set(cells)),name
     return ''.join(sorted(cells))
 
-def check(original=None,previous=None,baseline=None):
+def check_variant(f,info,target):
+    # Compare with the frozen font, independently of the editable assignments.
+    assert digest(TTF.read_bytes())==RELEASE_TTF, 'Expected the v1.121 release TTF'
+    points=EXPECTED_POINTS[target]
+    size=[max(axis)-min(axis) for axis in zip(*points)]
+    assert max(size)==384 and all(-192<=v<=192 for p in points for v in p)
+    inset=(384-size[1])//2
+    with TTFont(TTF) as release:
+        assert f.getGlyphOrder()==release.getGlyphOrder()
+        for tag in ('cmap','hmtx','hhea','OS/2','post','GDEF','GPOS','GSUB'):
+            assert f.reader[tag]==release.reader[tag],f'{tag} differs from v1.121'
+        for name in release.getGlyphOrder():
+            g,old=f['glyf'][name],release['glyf'][name]
+            if name=='.notdef':
+                assert g.getCoordinates(f['glyf'])==old.getCoordinates(release['glyf'])
+                continue
+            pat=geometry(f,name,target)
+            assert pat==geometry(release,name),name
+            if pat:
+                assert (g.xMin,g.xMax)==(old.xMin,old.xMax),name
+                assert (g.yMin,g.yMax)==(old.yMin+inset,old.yMax-inset),name
+    expected=json.loads(MAP.read_text(encoding='utf-8'))
+    expected['family']=target.family
+    grid=expected['grid']
+    grid['pip_shape']=target.shape
+    assert grid.pop('diameter')==384
+    if target==SQUARE:
+        grid['side']=384
+    else:
+        grid.update(orientation='vertex up',max_box=[384,384],ink_size=size,
+                    vertices_from_box_center=[list(p) for p in points])
+    assert info==expected, 'Variant character map differs from v1.121'
+
+def check(original=None,previous=None,baseline=None,*,target=None):
     if not __debug__:
         raise RuntimeError('Run the validator without Python optimization.')
-    raw=TTF.read_bytes()
-    f=TTFont(TTF,checkChecksums=2)
+    # With no target, standalone validation still reads the shipped files.
+    ttf,charmap=(target.ttf,target.charmap) if target else (TTF,MAP)
+    target=target or CIRCLE
+    raw=ttf.read_bytes()
+    f=TTFont(ttf,checkChecksums=2)
     for tag in f.reader.keys():
         f.reader[tag]
         f[tag]
@@ -87,8 +156,8 @@ def check(original=None,previous=None,baseline=None):
     ofl=(OUT.parent/'OFL.txt').read_bytes()
     assert digest(ofl)==OFL_SHA and ofl.decode().splitlines()[0]==f['name'].getDebugName(0)
     names={0:f'Copyright 2026 The {FAMILY} Project Authors ({PROJECT})',
-           1:FAMILY,2:'Regular',3:VERSION+';NONE;NullByte-Regular',
-           4:FAMILY+' Regular',5:'Version '+VERSION,6:'NullByte-Regular',
+           1:target.family,2:'Regular',3:VERSION+';NONE;'+target.postscript,
+           4:target.family+' Regular',5:'Version '+VERSION,6:target.postscript,
            8:'The Null Byte Project Authors',9:'LJ Robinson',11:PROJECT,
            14:'https://openfontlicense.org'}
     for i,wanted in names.items():
@@ -114,12 +183,15 @@ def check(original=None,previous=None,baseline=None):
     assert {ord(toUnicode(n)) for n in names if n not in extra}==core
     assert {ALT_CARON if n=='uni030C.alt' else n for n in extra}==set(ROLES.values())
     assert f.getGlyphOrder()[0]=='.notdef' and set(ROLES.values()).isdisjoint(cmap.values())
-    assert geometry(f,ALT_CARON)=='7' and f['hmtx'][ALT_CARON][0]==0
+    assert geometry(f,ALT_CARON,target)=='7' and f['hmtx'][ALT_CARON][0]==0
     assert f['GDEF'].table.GlyphClassDef.classDefs[ALT_CARON]==3
-    assert fingerprint(f,True)==BASELINE_OUTLINES
-    assert fingerprint(f)==ASCII_SHA
-    info=json.loads(MAP.read_text(encoding='utf-8'))
-    assert (info['family'],info['version'],info['repository'])==(FAMILY,VERSION,PROJECT)
+    info=json.loads(charmap.read_text(encoding='utf-8'))
+    assert (info['family'],info['version'],info['repository'])==(target.family,VERSION,PROJECT)
+    if target!=CIRCLE:
+        check_variant(f,info,target)
+    else:
+        assert fingerprint(f,True)==BASELINE_OUTLINES
+        assert fingerprint(f)==ASCII_SHA
     records=read_map()
     assert {cp for cp,r in records.items() if r['gf_latin_core']}==core
     assert set(records)==set(cmap)
@@ -132,7 +204,7 @@ def check(original=None,previous=None,baseline=None):
     for cp,name in cmap.items():
         ch=chr(cp)
         r=records[cp]
-        pat=geometry(f,name)
+        pat=geometry(f,name,target)
         patterns[ch]=pat
         assert pat==r['positions'] and r['glyph']==name
         is_mark=ud.category(ch)=='Mn'
@@ -148,7 +220,7 @@ def check(original=None,previous=None,baseline=None):
             blanks.append(cp)
     assert set(blanks)=={32,160,0x2028,0x2029}
     for name,pat in HELPER.items():
-        assert geometry(f,name)==pat and f['hmtx'][name][0]==ADV
+        assert geometry(f,name,target)==pat and f['hmtx'][name][0]==ADV
         if name=='i.loclTRK':
             assert pat==patterns['i']
         else:
@@ -156,7 +228,7 @@ def check(original=None,previous=None,baseline=None):
     assert len(set(HELPER.values()))==len(HELPER)
     assert info['core_roles']==ROLES and info['unencoded']=={**HELPER,**VARIANTS}
     for name,pat in VARIANTS.items():
-        assert geometry(f,name)==pat and pat not in seen
+        assert geometry(f,name,target)==pat and pat not in seen
         assert f['hmtx'][name][0]==0 and f['GDEF'].table.GlyphClassDef.classDefs[name]==3
     assert len(set(VARIANTS.values()))==len(VARIANTS)
     for accented,base in CARONS.items():
@@ -225,8 +297,8 @@ def check(original=None,previous=None,baseline=None):
         decomp=base_letter+'\u0300'
         assert nfd(composed)==decomp
         name=win_cmap.cmap[ord(composed)]
-        assert f.getGlyphID(name)>0 and geometry(f,name)==expected
-        assert f['glyf'][name].numberOfContours==len(expected)
+        assert f.getGlyphID(name)>0 and geometry(f,name,target)==expected
+        assert f['glyf'][name].numberOfContours==len(expected)+(2 if target==HEXAGON else 0)
         assert ligs[(cmap[ord(base_letter)],cmap[0x300])]==name
         for lang in ('und','en','cy','vi'):
             assert shape(decomp,lang)==shape(composed,lang)==[(name,ADV,0,0)]
@@ -264,22 +336,34 @@ def check(original=None,previous=None,baseline=None):
     assert variants==set(VARIANTS)
     for base,sub in zip('ijį',[cmap[0x131],cmap[0x237],'iogonek.dotless']):
         assert shape(base+'\u030b')[0][0]==sub
-    result={'family':FAMILY,'version':VERSION,'repository':PROJECT,
+    result={'family':target.family,'version':VERSION,'repository':PROJECT,'pip_shape':target.shape,
             'mapped_codepoints':len(cmap),'unchanged_1_101_patterns':len(prior),
             'added_codepoints':len(set(cmap)-set(core)-SEPARATORS),
             'distinct_dotted_circle_previews':len(dotted),
-            'numberOfHMetrics':f['hhea'].numberOfHMetrics,'zero_advance_glyphs':zero_width,'ttf_sha256':digest(raw),'map_sha256':digest(MAP.read_bytes()),
+            'numberOfHMetrics':f['hhea'].numberOfHMetrics,'zero_advance_glyphs':zero_width,'ttf_sha256':digest(raw),'map_sha256':digest(charmap.read_bytes()),
             'gf_latin_core_git_blob':BLOB,'required':len(core),'covered':len(core&set(cmap)),
             'missing':sorted(core-set(cmap)),'retained_non_core':['U+2028','U+2029'],
-            'printable_ascii_matching_reference':95,'ascii_outline_metrics_sha256':ASCII_SHA,
             'distinct_visible_spacing':len(seen)-len(marks),'nonspacing_marks':len(marks),
             'encoded_nonempty_pattern_collisions':0,'blank_codepoints':['U+%04X'%c for c in sorted(blanks)],
-            'spacing_advance':ADV,'pip_diameter':2*RADIUS,'case_pairs_plus_one':len(info['case_pairs']),
+            'spacing_advance':ADV,'case_pairs_plus_one':len(info['case_pairs']),
             'all_us_shift_inheritance':47,'matched_nfc_nfd':len(decomposed),
             'spacing_mark_tests':len(bases)*len(marks),'two_mark_attachment_tests':len(marks)**2,
             'harfbuzz':hb.version_string(),'ofl_sha256':digest(ofl)}
-    result.update(baseline_outline_metrics=BASELINE_OUTLINES,unchanged_1_111=373,
-        default_mark_grids_matching_1_111=len(runs),core_entries=len(names),core_unencoded_roles=ROLES,
+    if target!=CIRCLE:
+        result.update(reference_1_121_sha256=RELEASE_TTF,
+                      glyphs_matching_1_121_grids_and_metrics=len(f.getGlyphOrder()))
+        if target==SQUARE:
+            result.update(pip_side=2*RADIUS)
+        else:
+            size=info['grid']['ink_size']
+            result.update(ink_size=size,axis_clearance=[STEP-d for d in size],
+                          vertices=EXPECTED_POINTS[target],pitch=STEP,
+                          unchanged_tables=['cmap','hmtx','hhea','OS/2','post','GDEF','GPOS','GSUB'])
+    else:
+        result.update(pip_diameter=2*RADIUS,printable_ascii_matching_reference=95,
+                      ascii_outline_metrics_sha256=ASCII_SHA,baseline_outline_metrics=BASELINE_OUTLINES,
+                      unchanged_1_111=373)
+    result.update(default_mark_grids_matching_1_111=len(runs),core_entries=len(names),core_unencoded_roles=ROLES,
         locl_systems=list(LANGUAGES),dutch_sequences=2,canonical_pairs=len(list(canonical_pairs(records))),
         win=[os2.usWinAscent,os2.usWinDescent],typo_and_hhea=[1933,-525,0],use_typo_metrics=True)
     result.update(y_grave=ygrave,windows_bmp_core_coverage=len(core & set(win_cmap.cmap)),
@@ -302,7 +386,7 @@ def check(original=None,previous=None,baseline=None):
         assert digest(original.read_bytes())==ORIGINAL and fingerprint(TTFont(original))==ASCII_SHA
         sizes=[16,32,64,96,128,256,320]
         for size in sizes:
-            fonts=[ImageFont.truetype(str(p),size) for p in (original,TTF)]
+            fonts=[ImageFont.truetype(str(p),size) for p in (original,ttf)]
             for ch in map(chr,range(32,127)):
                 assert len({(face.getbbox(ch,anchor='ls'),face.getlength(ch),bytes(face.getmask(ch))) for face in fonts})==1
         result.update(original_sha256=ORIGINAL,ascii_render_sizes=sizes,ascii_render_matches=len(sizes)*95)
@@ -316,20 +400,30 @@ def check(original=None,previous=None,baseline=None):
             assert geometry(old,old_name)==patterns[chr(cp)]
         sizes=[13,16,17,23,32,55,64,73,96,128,256,320]
         for size in sizes:
-            fonts=[ImageFont.truetype(str(p),size) for p in (previous,TTF)]
+            fonts=[ImageFont.truetype(str(p),size) for p in (previous,ttf)]
             for ch in prior:
                 assert len({(face.getbbox(ch,anchor='ls'),face.getlength(ch),bytes(face.getmask(ch))) for face in fonts})==1,(size,ch)
         result.update(previous_sha256=PRIOR_TTF,prior_render_sizes=sizes,prior_render_matches=len(sizes)*len(prior))
     return result
 
-if __name__=='__main__':
+def parse_args(default_shape=None):
     parser=argparse.ArgumentParser()
+    add_shape_option(parser,default_shape)
     parser.add_argument('--original',type=Path,help='Optional path to the unchanged 1.000 TTF')
     parser.add_argument('--previous',type=Path,help='Optional path to the 1.101 TTF')
     parser.add_argument('--baseline',type=Path,help='Optional immutable v1.111 reference TTF')
     parser.add_argument('--report',type=Path)
     args=parser.parse_args()
-    report=json.dumps(check(args.original,args.previous,args.baseline),indent=2)+'\n'
+    if args.shape not in (None,'circle') and (args.original or args.previous):
+        parser.error('--original and --previous compare circular raster images and require circle pips')
+    return args
+
+def run_validation(args):
+    result=check(args.original,args.previous,args.baseline,target=TARGETS.get(args.shape))
+    report=json.dumps(result,indent=2)+'\n'
     if args.report:
-        args.report.write_text(report,encoding='utf-8')
+        args.report.write_text(report,encoding='utf-8',newline='\n')
     print(report,end='')
+
+if __name__=='__main__':
+    run_validation(parse_args())

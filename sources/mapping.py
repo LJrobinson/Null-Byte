@@ -6,14 +6,15 @@ import unicodedata as ud
 from localization import (LANGUAGES, LOCAL, ALT_CARON, ROLES, REFERENCE,
                           canonical_features, localized_features)
 from fontTools.agl import UV2AGL
-from build_pip_font import OUT, ADV, STEP, RADIUS, CAP, EM, load_patterns
+from build_pip_font import OUT, ADV, STEP, RADIUS, CAP, EM, VERTICES, load_patterns
+from targets import CIRCLE, SQUARE
 
 NAM=OUT/'GF_Latin_Core.nam'
 SOURCE='https://github.com/googlefonts/glyphsets/blob/main/data/results/nam/GF_Latin_Core.nam'
 BLOB='1d861a25c49089d1b8818c7a284afff576424ef3'
 MAP=OUT.parent/'documentation/NullByte-Regular.json'
 TTF=OUT.parent/'fonts/ttf/nullbyte/NullByte-Regular.ttf'
-FAMILY='Null Byte'
+FAMILY=CIRCLE.family
 VERSION='1.121'
 PROJECT='https://github.com/LJrobinson/Null-Byte'
 SEPARATORS={0x2028,0x2029}
@@ -135,12 +136,12 @@ def layout_features(records):
           '} mkmk;']
     return '\n'.join(fea)+'\n'
 
-def write_map(records):
+def write_map(records,target=CIRCLE):
     glyphs={r['character']:r['positions'] for r in records.values()}
     with (OUT/'ascii.csv').open(newline='') as src:
         us={a:b for a,b,*_ in list(csv.reader(src))[1:] if a!='SPACE'}
     case=dict(case_pairs(records))
-    data={'family':FAMILY,'style':'Regular','version':VERSION,'repository':PROJECT,
+    data={'family':target.family,'style':'Regular','version':VERSION,'repository':PROJECT,
           'source':{'url':SOURCE,'git_blob':BLOB,'sha256':hashlib.sha256(NAM.read_bytes()).hexdigest()},
           'grid':{'indices':[[0,1,2],[3,4,5],[6,7,8]],'units_per_em':EM,'advance':ADV,
                   'diameter':2*RADIUS,'pitch':STEP,'column_centers':[ADV//2+i*STEP for i in (-1,0,1)],
@@ -153,5 +154,15 @@ def write_map(records):
           'localized':{'language_systems':LANGUAGES,'positions':LOCAL,'aliases':{'i.loclTRK':'i'}},
           'component_pip':{ALT_CARON:'7'},'us':us,'case_pairs':case,
           'records':{r['codepoint']:r for r in records.values()}}
-    MAP.parent.mkdir(exist_ok=True)
-    MAP.write_text(json.dumps(data,ensure_ascii=False,indent=2).replace('\u2028',r'\u2028').replace('\u2029',r'\u2029')+'\n',encoding='utf-8')
+    if target==SQUARE:
+        data['grid']['pip_shape']='square'
+        data['grid']['side']=data['grid'].pop('diameter')
+    elif target.sides:
+        grid=data['grid']
+        box=grid.pop('diameter')
+        points=VERTICES[target.shape]
+        grid.update(pip_shape=target.shape,orientation='vertex up',max_box=[box,box],
+                    vertices_from_box_center=points,
+                    ink_size=[max(axis)-min(axis) for axis in zip(*points)])
+    target.folder.mkdir(parents=True,exist_ok=True)
+    target.charmap.write_text(json.dumps(data,ensure_ascii=False,indent=2).replace('\u2028',r'\u2028').replace('\u2029',r'\u2029')+'\n',encoding='utf-8',newline='\n')

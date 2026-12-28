@@ -1,5 +1,7 @@
+import argparse
 from ctypes import CDLL, Structure, c_char_p, c_void_p, c_uint16, c_uint32, c_double, c_long, c_bool
 from pathlib import Path
+from targets import TARGETS, add_shape_option
 def system_framework(name):
     return CDLL('/System/Library/Frameworks/'+name+'.framework/'+name)
 def api(lib,name,restype,*argtypes):
@@ -10,9 +12,13 @@ def api(lib,name,restype,*argtypes):
 class CGSize(Structure):
     _fields_=[('width',c_double),('height',c_double)]
 import json
+parser=argparse.ArgumentParser()
+add_shape_option(parser,default=None)
+target=TARGETS.get(parser.parse_args().shape)
 base=Path(__file__).resolve().parents[1]
-file=base/'fonts/ttf/nullbyte/NullByte-Regular.ttf'
-data=json.loads((base/'documentation/NullByte-Regular.json').read_text())
+file=target.ttf if target else base/'fonts/ttf/nullbyte/NullByte-Regular.ttf'
+charmap=target.charmap if target else base/'documentation/NullByte-Regular.json'
+data=json.loads(charmap.read_text(encoding='utf-8'))
 records=list(data['records'].values())
 count=len(records)
 

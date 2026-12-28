@@ -1,9 +1,12 @@
-"""Null Byte's original ASCII importer and quadratic outline routines.
+"""Null Byte's original ASCII importer and pip outline routines.
 Adapted from work/build_pip_font.py. Compilation is now handled by build.sh.
 """
 import csv
+from functools import partial
+from math import cos, sin, tau
 from pathlib import Path
 from fontTools.pens.ttGlyphPen import TTGlyphPen
+from targets import HEXAGON, POLYGONS
 
 OUT = Path(__file__).resolve().parent
 EM=2048
@@ -43,11 +46,52 @@ def circle(pen,cx,cy):
             pen.qCurveTo(turn(control),turn(end))
     pen.closePath()
 
-def glyph(pat):
-    pen=TTGlyphPen(None)
+def square(pen,cx,cy):
+    # Clockwise, sharing all four extrema with the original circle.
+    pen.moveTo((cx-RADIUS,cy+RADIUS))
+    pen.lineTo((cx+RADIUS,cy+RADIUS))
+    pen.lineTo((cx+RADIUS,cy-RADIUS))
+    pen.lineTo((cx-RADIUS,cy-RADIUS))
+    pen.closePath()
+
+def polygon_vertices(sides):
+    """Clockwise from the apex in font coordinates. Round only at the end."""
+    ring=[(sin(tau*i/sides),cos(tau*i/sides)) for i in range(sides)]
+    xs,ys=zip(*ring)
+    # For odd polygons the center of the bounding box differs from the circumcenter.
+    mx,my=(min(xs)+max(xs))/2,(min(ys)+max(ys))/2
+    scale=2*RADIUS/max(max(xs)-min(xs),max(ys)-min(ys))
+    return tuple((round((x-mx)*scale),round((y-my)*scale)) for x,y in ring)
+
+def polygon(pen,cx,cy,*,vertices):
+    x,y=vertices[0]
+    pen.moveTo((cx+x,cy+y))
+    for x,y in vertices[1:]:
+        pen.lineTo((cx+x,cy+y))
+    pen.closePath()
+
+VERTICES={t.shape:polygon_vertices(t.sides) for t in POLYGONS}
+PIPS={'circle':circle,'square':square,
+      **{name:partial(polygon,vertices=v) for name,v in VERTICES.items()}}
+
+def draw_pattern(pen,pat,width,shape='circle'):
+    draw=PIPS[shape]
+    centers=[]
     for cell in pat:
         row,col=divmod(int(cell),3)
-        circle(pen,ADV//2+(col-1)*STEP, CAP//2+(1-row)*STEP)
+        center=(width//2+(col-1)*STEP,CAP//2+(1-row)*STEP)
+        draw(pen,*center)
+        centers.append(center)
+    if shape==HEXAGON.shape and centers:
+        # The ink is 26 units narrower on each side. Isolated points at the
+        # original extremes retain the glyph origin and both logical bearings.
+        for (x,y),offset in ((min(centers),-RADIUS),(max(centers),RADIUS)):
+            pen.moveTo((x+offset,y))
+            pen.endPath()
+
+def glyph(pat,shape='circle'):
+    pen=TTGlyphPen(None)
+    draw_pattern(pen,pat,ADV,shape)
     return pen.glyph()
 
 def missing(pen=None):

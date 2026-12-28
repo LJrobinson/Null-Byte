@@ -1,20 +1,24 @@
-"""Generate the editable quadratic UFO from the designer's nine-position alphabet."""
+"""Generate an editable UFO from the designer's nine-position alphabet."""
+import argparse
 from pathlib import Path
 from localization import ALT_CARON
 from ufoLib2 import Font
 from ufoLib2.objects import Info
-from build_pip_font import circle, missing, ADV as WIDTH, CAP, STEP, EM
-from mapping import read_map, glyph_name, write_map, layout_features, HELPER, FAMILY, VERSION, PROJECT, CARONS, VARIANTS
+from build_pip_font import draw_pattern, missing, ADV as WIDTH, CAP, STEP, EM
+from mapping import read_map, glyph_name, write_map, layout_features, HELPER, VERSION, PROJECT, CARONS, VARIANTS
+from targets import CIRCLE, TARGETS, add_shape_option
 
 HERE=Path(__file__).resolve().parent
 COPYRIGHT=(HERE.parent/'OFL.txt').read_text(encoding="utf-8").splitlines()[0]
 REPO=COPYRIGHT.split('(')[1].rstrip(')')
 
-def create_ufo():
+def create_ufo(target=CIRCLE):
     assert REPO==PROJECT
+    adjective={'circle':'circular','square':'square','triangle':'equilateral triangular',
+               'pentagon':'regular pentagonal','hexagon':'regular hexagonal'}[target.shape]
     f=Font()
     f.info=Info(
-        familyName=FAMILY,styleName='Regular',styleMapStyleName='regular',
+        familyName=target.family,styleName='Regular',styleMapStyleName='regular',
         versionMajor=1,versionMinor=int(VERSION.split('.')[1]),year=2026,unitsPerEm=EM,
         copyright=COPYRIGHT,capHeight=CAP,xHeight=CAP,ascender=1933,descender=-525,
         openTypeHeadCreated='2026/12/27 00:00:00',
@@ -29,14 +33,14 @@ def create_ufo():
         openTypeOS2CodePageRanges=[0,1,4,7,8],
         openTypeNameDesigner='LJ Robinson',openTypeNameDesignerURL='https://github.com/LJrobinson',
         openTypeNameManufacturer='The Null Byte Project Authors',openTypeNameManufacturerURL=REPO,
-        openTypeNameDescription='Monospaced display cipher using equal circular pips on a three-by-three grid.',
+        openTypeNameDescription=f'Monospaced display cipher using equal {adjective} pips on a three-by-three grid.',
         openTypeNameLicense='This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',
         openTypeNameLicenseURL='https://openfontlicense.org',
         openTypeOS2VendorID='NONE',openTypeOS2Type=[],openTypeOS2WeightClass=400,
         openTypeOS2WidthClass=5,openTypeOS2Selection=[7,8],openTypeOS2Panose=[2,0,0,9,0,0,0,0,0,0],
         openTypeOS2StrikeoutSize=104,openTypeOS2StrikeoutPosition=704,
-        postscriptIsFixedPitch=True,postscriptFontName='NullByte-Regular',
-        postscriptFullName='Null Byte Regular',postscriptUnderlinePosition=-180,
+        postscriptIsFixedPitch=True,postscriptFontName=target.postscript,
+        postscriptFullName=target.family+' Regular',postscriptUnderlinePosition=-180,
         postscriptUnderlineThickness=96,
         openTypeGaspRangeRecords=[dict(rangeMaxPPEM=65535,rangeGaspBehavior=[0,1,2,3])])
     g=f.newGlyph('.notdef')
@@ -71,15 +75,16 @@ def create_ufo():
                 row,col=divmod(int(k),3)
                 pen.addComponent(ALT_CARON,(1,0,0,1,WIDTH//2+(col-1)*STEP,(2-row)*STEP))
             continue
-        for k in entry['positions']:
-            row,col=divmod(int(k),3)
-            circle(pen,g.width//2+(col-1)*STEP,CAP//2+(1-row)*STEP)
+        draw_pattern(pen,entry['positions'],g.width,target.shape)
     # Put all zero advances first after .notdef. The trailing fixed
     # advances then share one hmtx entry under the OpenType rules.
     f.glyphOrder=[order[0]]+sorted(order[1:],key=lambda k:f[k].width)
     f.features.text=layout_features(records)
-    f.save(HERE/'NullByte-Regular.ufo',overwrite=True)
-    write_map(records)
+    target.folder.mkdir(parents=True,exist_ok=True)
+    f.save(target.ufo,overwrite=True)
+    write_map(records,target)
 
 if __name__=='__main__':
-    create_ufo()
+    parser=argparse.ArgumentParser(description=__doc__)
+    add_shape_option(parser)
+    create_ufo(TARGETS[parser.parse_args().shape])

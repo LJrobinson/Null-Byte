@@ -33,31 +33,61 @@ The map treats ß and ẞ as a pair. Dotted İ, dotless ı and ȷ, and long ſ h
 
 ## Build
 
-Use Bash and Python 3.12. Run these commands in the extracted project directory. The checked-in assignments are the design source. The build does not download the glyph list or rerun the solver.
+Use Python 3.12 from the project root. The build reads the checked-in assignments and glyph list without rerunning the solver.
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
-bash sources/build.sh
+python3 sources/build.py
 python3 sources/specimen.py
 ```
 
-The build writes [the editable UFO](sources/NullByte-Regular.ufo), [the TTF](fonts/ttf/nullbyte/NullByte-Regular.ttf) and [the JSON map](documentation/NullByte-Regular.json), then validates the compiled font. The specimen command reads the resulting TTF. It uses macOS SF Mono and Arial for reference labels. On other systems, set `NULLBYTE_LABEL_FONT` to a local monospaced font with full Latin Core support. Use `NULLBYTE_FALLBACK_FONT` for any missing auxiliary labels. Different label fonts can change the PNG. Label fonts are not bundled.
+Circles are the default. Each build writes an editable UFO, a TTF, a JSON character map and `validation.json` under `build/<shape>/`. Git ignores these directories. The [release UFO](sources/NullByte-Regular.ufo), [TTF](fonts/ttf/nullbyte/NullByte-Regular.ttf), [map](documentation/NullByte-Regular.json) and published specimens stay in place. The Bash entry point `bash sources/build.sh` accepts the same options.
 
-The ordinary build checks all 373 encoded outlines and metrics against the 1.111 fingerprint, the earlier 95 and 321 assignments, localized substitutions and the default combining-mark grids. To run the optional direct comparisons, provide archived TTFs. The flags can be used independently.
+### Pip shapes
 
-```sh
-python3 sources/validate.py --original /path/to/original/NullByte-Regular.ttf --previous /path/to/1.101/NullByte-Regular.ttf --baseline /path/to/1.111/NullByte-Regular.ttf
+Each shape has a separate family and PostScript name. The 384-unit Square and the circular release serve as controls. Triangle, Pentagon and Hexagon use the same 384 × 384 maximum box. The generator uniformly scales an upright regular polygon, centers its bounding box on the original pip position, then rounds the coordinates to font units.
+
+| Shape | Build command | Output font |
+| --- | --- | --- |
+| Circle (default) | `python sources/build.py` | `build/circle/NullByte-Regular.ttf` |
+| Square | `python sources/build.py --shape square` | `build/square/NullByteSquare-Regular.ttf` |
+| Triangle | `python sources/build.py --shape triangle` | `build/triangle/NullByteTriangle-Regular.ttf` |
+| Pentagon | `python sources/build.py --shape pentagon` | `build/pentagon/NullBytePentagon-Regular.ttf` |
+| Hexagon | `python sources/build.py --shape hexagon` | `build/hexagon/NullByteHexagon-Regular.ttf` |
+
+To reproduce the three polygon builds and specimens in Windows PowerShell, use the project virtual environment. The review command reads the frozen circular TTF and existing Square build, checks both hashes and writes the comparison and native handoff under `build/review/`.
+
+```powershell
+foreach ($shape in 'triangle', 'pentagon', 'hexagon') {
+    .\.venv\Scripts\python.exe sources\build.py --shape $shape
+    .\.venv\Scripts\python.exe sources\specimen.py --shape $shape
+}
+.\.venv\Scripts\python.exe sources\review.py
 ```
 
-On macOS, `python3 sources/check_macos.py` also checks the monospaced flag and every advance with Core Text.
+Pass `--windows-kit "path/to/Null Byte Windows 1.121"` to `review.py` to include the adapted DirectWrite sources and any matching local runs. The kit directory remains read-only. See [native validation](NATIVE.md) for the input checksums, expected geometry, preserved Square results and platform instructions.
+
+The specimen command reads the selected build and saves its images in the same directory. Set `NULLBYTE_LABEL_FONT` to a local monospaced font with full Latin Core support if the default label font is unavailable. Use `NULLBYTE_FALLBACK_FONT` for any missing auxiliary labels. Label fonts are not bundled.
+
+### Validation
+
+Each variant runs the mapping, metrics, localization and shaping checks. The validator compares every contour against its expected shape and all 389 glyphs, including marks and components, against the pinned v1.121 assignments. It requires byte-identical character mapping, metrics and layout tables. The polygon maps include clockwise vertices, maximum box and actual ink size.
+
+Run `python sources/validate.py --shape triangle` with the desired shape to recheck a local build. Without a shape, standalone validation reads the checked-in release. Circle builds retain the 1.111 outline and metric fingerprint and the optional pixel comparisons against 1.000 and 1.101.
+
+```sh
+python3 sources/validate.py --shape circle --original /path/to/original/NullByte-Regular.ttf --previous /path/to/1.101/NullByte-Regular.ttf --baseline /path/to/1.111/NullByte-Regular.ttf
+```
+
+On macOS, `python3 sources/check_macos.py` checks the release's monospaced flag and every advance with Core Text. Add the corresponding `--shape` option for a local build.
 
 ## Editing
 
 - [ascii.csv](sources/ascii.csv) is the original assignment table. [build_pip_font.py](sources/build_pip_font.py) retains the original importer, grid dimensions and quadratic circle construction.
 - [extensions.csv](sources/extensions.csv) holds the 224 additions to 1.000. [auxiliary.csv](sources/auxiliary.csv) adds the 52 new assignments. Edit position columns as text. [mapping.py](sources/mapping.py) defines the layout features, structural controls and JSON schema.
-- [generate.py](sources/generate.py), [build.sh](sources/build.sh) and [finish.py](sources/finish.py) extend the 1.001 review build. Regenerating the UFO replaces direct edits. Keep lasting design edits in the CSV files or generator. To compile a manually edited UFO, skip the generation step and run the Fontmake and finishing commands from inside `sources`.
+- [generate.py](sources/generate.py), [build.py](sources/build.py) and [finish.py](sources/finish.py) extend the 1.001 review build. Regenerating the selected build replaces direct edits to its UFO. Keep lasting design edits in the CSV files or generator. To compile a manually edited UFO, skip generation, run the Fontmake command from `build.py` with the corresponding paths, then run `finish.py` with the same shape.
 - [assign.py](sources/assign.py) documents the original global assignment for Core. [assign_auxiliary.py](sources/assign_auxiliary.py) solves the added case pairs together. These tools overwrite `extensions.csv` and `auxiliary.csv`, respectively. Run them only when redesigning the map. The optional solver uses `numpy==2.3.5` and `scipy==1.18.1`. The normal build needs neither.
 - [GF_Latin_Core.nam](sources/GF_Latin_Core.nam) is a pinned copy of the [official list](https://github.com/googlefonts/glyphsets/blob/main/data/results/nam/GF_Latin_Core.nam). The validator checks its Git blob ID before measuring coverage.
 

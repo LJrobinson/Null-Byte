@@ -1,4 +1,5 @@
-"""Render Null Byte itself at fixed baselines, following the original nb_proof.py."""
+"""Render the selected local Null Byte build at fixed baselines."""
+import argparse
 import json
 import os
 from pathlib import Path
@@ -6,8 +7,13 @@ from functools import lru_cache
 from collections import Counter
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
-from mapping import MAP, TTF, required, SEPARATORS
+from mapping import required, SEPARATORS
+from targets import TARGETS, add_shape_option
 
+parser=argparse.ArgumentParser(description=__doc__)
+add_shape_option(parser)
+target=TARGETS[parser.parse_args().shape]
+MAP,TTF=target.charmap,target.ttf
 data=json.loads(MAP.read_text(encoding='utf-8'))
 chars=data['glyphs']
 pairs=data['case_pairs']
@@ -104,7 +110,7 @@ def proof(s,y,px):
         cell(c,W//2+(2*i-len(s)+1)*advance//2,y,px,False)
 
 # A live setting above the inventory shows unequal negative space.
-text(L-3,164,'Null Byte',134,mint,weight=3)
+text(L-3,164,target.family,134,mint,weight=3)
 text(R,99,'REGULAR   /   V'+data['version'],39,white,'rs',1)
 text(R,159,'LJ ROBINSON     •     GF LATIN CORE     /     319 ENCODED',30,slate,'rs')
 line(227)
@@ -150,12 +156,12 @@ line(4499)
 text(L,4545,'LABELS IN HEX    /    3 × 3 GRID    /    FIXED ADVANCE 2176',24,slate)
 text(R,4545,'ADDITIONAL BLANK CONTROLS    U+2028 LINE    U+2029 PARAGRAPH',24,slate,'rs')
 assert Counter(drawn)==Counter(set(map(ord,chars))-SEPARATORS)
-im.save(folder/'NullByte-Regular-specimen.png',optimize=True)
+im.save(folder/(target.postscript+'-specimen.png'),optimize=True)
 
 # A compact, captioned README specimen generated from the same compiled TTF.
 card=Image.new('RGB',(760,506),bg)
 art=ImageDraw.Draw(card)
-art.text((36,55),'NULL BYTE',font=face(28),fill=white,anchor='ls',stroke_width=1)
+art.text((36,55),target.family.upper(),font=face(28),fill=white,anchor='ls',stroke_width=1)
 art.text((724,54),'REGULAR   /   '+data['version'],font=face(16),fill=mint,anchor='rs')
 for i,word in enumerate(('Echo','Morning','MIDNIGHT')):
     y=86+134*i

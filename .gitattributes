@@ -1,0 +1,8 @@
+# Preserve bytes checked by the offline build, including on Windows.
+*.nam text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.fea text eol=lf
+*.ttf binary
+*.png binary

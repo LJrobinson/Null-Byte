@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <anchor x="0" y="704" name="_grid"/>
+  <anchor x="0" y="704" name="grid"/>
+  <outline>
+    <contour>
+      <point x="0" y="384" type="qcurve" smooth="yes"/>
+      <point x="51" y="384"/>
+      <point x="96" y="358" type="qcurve" smooth="yes"/>
+      <point x="141" y="333"/>
+      <point x="166" y="288" type="qcurve" smooth="yes"/>
+      <point x="192" y="243"/>
+      <point x="192" y="192" type="qcurve" smooth="yes"/>
+      <point x="192" y="141"/>
+      <point x="166" y="96" type="qcurve" smooth="yes"/>
+      <point x="141" y="51"/>
+      <point x="96" y="26" type="qcurve" smooth="yes"/>
+      <point x="51" y="0"/>
+      <point x="0" y="0" type="qcurve" smooth="yes"/>
+      <point x="-51" y="0"/>
+      <point x="-96" y="26" type="qcurve" smooth="yes"/>
+      <point x="-141" y="51"/>
+      <point x="-166" y="96" type="qcurve" smooth="yes"/>
+      <point x="-192" y="141"/>
+      <point x="-192" y="192" type="qcurve" smooth="yes"/>
+      <point x="-192" y="243"/>
+      <point x="-166" y="288" type="qcurve" smooth="yes"/>
+      <point x="-141" y="333"/>
+      <point x="-96" y="358" type="qcurve" smooth="yes"/>
+      <point x="-51" y="384"/>
+    </contour>
+  </outline>
+</glyph>
